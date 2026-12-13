@@ -156,7 +156,7 @@ export function ProjectsGallery({ locale }: { locale: Locale }) {
                 <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-lg border border-white/10 bg-black/40">
                   <Image
                     src={p.logo}
-                    alt=""
+                    alt={`Logo de ${p.name}`}
                     fill
                     sizes="36px"
                     className={`object-contain ${logoInsetClass(p, "sm")}`}

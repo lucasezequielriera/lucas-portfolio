@@ -41,7 +41,7 @@ export function ExperiencePanel({ locale }: { locale: Locale }) {
             <div className="flex items-center gap-3 sm:hidden">
               {entry.logo ? (
                 <div className="relative h-7 w-7 shrink-0 overflow-hidden rounded">
-                  <Image src={entry.logo} alt="" fill sizes="28px" className="object-contain" />
+                  <Image src={entry.logo} alt={`Logo de ${entry.name}`} fill sizes="28px" className="object-contain" />
                 </div>
               ) : (
                 <div className="h-7 w-7 shrink-0 rounded bg-white/[0.06]" />
@@ -70,7 +70,7 @@ export function ExperiencePanel({ locale }: { locale: Locale }) {
                   <div className="flex h-full items-center justify-between gap-2 px-3">
                     {entry.logo ? (
                       <div className="relative h-6 w-6 shrink-0 overflow-hidden rounded">
-                        <Image src={entry.logo} alt="" fill sizes="24px" className="object-contain" />
+                        <Image src={entry.logo} alt={`Logo de ${entry.name}`} fill sizes="24px" className="object-contain" />
                       </div>
                     ) : (
                       <span />

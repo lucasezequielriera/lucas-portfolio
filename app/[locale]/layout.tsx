@@ -111,7 +111,7 @@ export default async function LocaleLayout({
             name: "Lucas Riera",
             url: "https://www.lucasriera.com",
             jobTitle: [
-              "AI Product Engineer",
+              "Web Developer & AI Automation",
               "Product Engineer",
               "Software Developer",
               "Programador",
@@ -219,7 +219,7 @@ export default async function LocaleLayout({
               : "Lucas Riera — Web Development",
             url: "https://www.lucasriera.com",
             description: t.meta.ogDescription(yearsExp),
-            priceRange: "$$",
+            priceRange: "$",
             address: {
               "@type": "PostalAddress",
               addressLocality: "Madrid",

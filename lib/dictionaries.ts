@@ -220,12 +220,12 @@ const es: Dictionary = {
   hero: {
     badge: "Product Engineer con IA · Madrid · Remoto",
     location: "España",
-    h1: "Construyo productos con IA",
-    h1Accent: " que la gente usa todos los días.",
+    h1: "Hago páginas web y sistemas",
+    h1Accent: " y les meto IA para automatizar lo que te quita tiempo.",
     description: (years) =>
       `${years} años construyendo software. Ahora me estoy metiendo en auditoría y seguridad de sistemas de IA.`,
     pitch: (years) =>
-      `${years} años construyendo software.`,
+      `${years} años construyendo páginas web, sistemas e IA para negocios.`,
     showcaseLabel: "Proyectos destacados",
     ctaPrimary: "Ver lo que construí",
     ctaSecondary: "Escríbeme",
@@ -293,16 +293,16 @@ const es: Dictionary = {
     label: "Servicios",
     title: "Lo que hago.",
     description:
-      "Desarrollo web, plataformas a medida y consultoría técnica. Para empresas y para quien está empezando.",
-    saasTitle: "Plataformas & SaaS",
+      "Páginas web, sistemas para negocios e implementación de IA. Para empresas y para quien está empezando.",
+    saasTitle: "Páginas web y sistemas",
     saasDescription:
-      "Auth, base de datos, API, panel de control y toda la lógica de negocio del medio. Del esquema inicial al deploy.",
-    systemsTitle: "Sistemas Web",
+      "Sitios, plataformas y paneles a medida: base de datos, lógica de negocio y diseño propio, de punta a punta.",
+    systemsTitle: "IA y automatización",
     systemsDescription:
-      "Aplicaciones internas, dashboards e integraciones con los servicios que ya usas.",
-    websTitle: "Portfolios & Webs",
+      "Procesos que hoy haces a mano, resueltos con modelos de IA metidos donde ahorran horas de verdad.",
+    websTitle: "Consultoría técnica",
     websDescription:
-      "Sitios rápidos, con diseño propio y animaciones que no estorban.",
+      "Revisión de arquitectura y rendimiento, y una segunda opinión antes de una decisión cara de revertir.",
   },
   testimonials: {
     label: "Testimonios",
@@ -386,20 +386,23 @@ const es: Dictionary = {
     backHome: "Volver al inicio",
   },
   meta: {
-    title: "Lucas Riera — Product Engineer con IA",
+    title: "Lucas Riera — Páginas web, sistemas e IA para negocios",
     description: (years) =>
-      `${years} años construyendo software. Desarrollo web, plataformas a medida y soluciones con IA para empresas y startups desde Madrid.`,
-    ogTitle: "Lucas Riera — Product Engineer con IA",
+      `Hago páginas web, sistemas a medida e implemento IA para automatizar procesos. ${years} años construyendo software para empresas desde Madrid.`,
+    ogTitle: "Lucas Riera — Páginas web, sistemas e IA para negocios",
     ogDescription: (years) =>
-      `${years} años construyendo software. Desarrollo web, IA y consultoría técnica para equipos de todo el mundo.`,
+      `Páginas web, sistemas para negocios e IA que automatiza procesos. ${years} años de experiencia, para empresas de todo el mundo.`,
     keywords: [
       "Lucas Riera",
       "product engineer",
       "product engineer con IA",
       "ingeniero de producto",
-      "AI trust engineer",
-      "auditoría de IA",
-      "seguridad en sistemas de IA",
+      "sistemas para negocios",
+      "automatización de procesos",
+      "automatización con IA",
+      "implementación de IA para empresas",
+      "sistemas a medida",
+      "páginas web para empresas",
       "programador",
       "programador web",
       "programador Madrid",
@@ -490,12 +493,12 @@ const en: Dictionary = {
   hero: {
     badge: "Product Engineer with AI · Madrid · Remote",
     location: "Spain",
-    h1: "I build AI products",
-    h1Accent: " people actually use.",
+    h1: "I build websites and systems",
+    h1Accent: " and add AI to automate what's eating your time.",
     description: (years) =>
       `${years} years building software. Lately I've been getting into AI systems auditing and security.`,
     pitch: (years) =>
-      `${years} years building software.`,
+      `${years} years building websites, systems and AI for businesses.`,
     showcaseLabel: "Featured work",
     ctaPrimary: "See what I built",
     ctaSecondary: "Write to me",
@@ -563,16 +566,16 @@ const en: Dictionary = {
     label: "Services",
     title: "What I do.",
     description:
-      "Web development, custom platforms and technical consulting. For companies and for people just starting out.",
-    saasTitle: "Platforms & SaaS",
+      "Websites, business systems and AI implementation. For companies and for people just starting out.",
+    saasTitle: "Websites & systems",
     saasDescription:
-      "Auth, database, API, admin panel and all the business logic in between. From the first schema to deploy.",
-    systemsTitle: "Web Systems",
+      "Sites, platforms and admin panels built to order: database, business logic and your own design, end to end.",
+    systemsTitle: "AI & automation",
     systemsDescription:
-      "Internal apps, dashboards and integrations with the services you already use.",
-    websTitle: "Portfolios & Websites",
+      "Processes you do by hand today, solved with AI models put where they actually save hours.",
+    websTitle: "Technical consulting",
     websDescription:
-      "Fast sites, with design of their own and animations that stay out of the way.",
+      "Architecture and performance review, and a second opinion before a decision that's expensive to undo.",
   },
   testimonials: {
     label: "Testimonials",
@@ -656,19 +659,22 @@ const en: Dictionary = {
     backHome: "Back to home",
   },
   meta: {
-    title: "Lucas Riera — Product Engineer with AI",
+    title: "Lucas Riera — Websites, business systems and AI",
     description: (years) =>
-      `${years} years building software. Web development, custom platforms and AI-powered products for startups and companies, from Madrid.`,
-    ogTitle: "Lucas Riera — Product Engineer with AI",
+      `I build websites, custom business systems and implement AI to automate processes. ${years} years building software for companies from Madrid.`,
+    ogTitle: "Lucas Riera — Websites, business systems and AI",
     ogDescription: (years) =>
-      `${years} years building software. Web development, AI and technical consulting for teams anywhere.`,
+      `Websites, business systems and AI that automates processes. ${years} years of experience, for companies worldwide.`,
     keywords: [
       "Lucas Riera",
       "product engineer",
       "AI product engineer",
-      "AI trust engineer",
-      "AI auditing",
-      "AI security",
+      "business systems",
+      "process automation",
+      "AI automation for business",
+      "AI implementation for companies",
+      "custom business systems",
+      "websites for companies",
       "software developer",
       "remote software developer",
       "hire software developer",
@@ -750,12 +756,12 @@ const fr: Dictionary = {
     ...en.hero,
     badge: "Product Engineer avec IA · Madrid · Remote",
     location: "Espagne",
-    h1: "Je construis des produits IA",
-    h1Accent: " que les gens utilisent vraiment.",
+    h1: "Je crée des sites et des systèmes",
+    h1Accent: " et j'y ajoute l'IA pour automatiser ce qui vous prend du temps.",
     description: (years) =>
       `${years} ans à construire des logiciels. En ce moment je me plonge dans l'audit et la sécurité des systèmes d'IA.`,
     pitch: (years) =>
-      `${years} ans à construire des logiciels.`,
+      `${years} ans à créer des sites, des systèmes et de l'IA pour les entreprises.`,
     showcaseLabel: "Projets phares",
     ctaPrimary: "Voir ce que j'ai construit",
     ctaSecondary: "Écrivez-moi",
@@ -813,7 +819,16 @@ const fr: Dictionary = {
     label: "Services",
     title: "Ce que je fais.",
     description:
-      "Développement web, plateformes sur mesure et conseil technique. Pour les entreprises et pour ceux qui démarrent.",
+      "Sites web, systèmes pour entreprises et implémentation de l'IA. Pour les entreprises et pour ceux qui démarrent.",
+    saasTitle: "Sites et systèmes",
+    saasDescription:
+      "Sites, plateformes et panneaux d'administration sur mesure : base de données, logique métier et design propre, de bout en bout.",
+    systemsTitle: "IA et automatisation",
+    systemsDescription:
+      "Des processus que vous faites aujourd'hui à la main, résolus avec des modèles d'IA placés là où ils font vraiment gagner des heures.",
+    websTitle: "Conseil technique",
+    websDescription:
+      "Revue d'architecture et de performance, et un deuxième avis avant une décision coûteuse à annuler.",
   },
   testimonials: {
     ...en.testimonials,
@@ -889,18 +904,20 @@ const fr: Dictionary = {
   },
   meta: {
     ...en.meta,
-    title: "Lucas Riera — Product Engineer avec IA",
+    title: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
     description: (years) =>
-      `${years} ans à construire des logiciels. Développement web, plateformes sur mesure et solutions IA, depuis Madrid.`,
-    ogTitle: "Lucas Riera — Product Engineer avec IA",
+      `Je crée des sites web, des systèmes sur mesure et j'implémente l'IA pour automatiser des processus. ${years} ans à construire des logiciels pour des entreprises depuis Madrid.`,
+    ogTitle: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
     ogDescription: (years) =>
-      `${years} ans à construire des logiciels. Développement web, IA et conseil technique.`,
+      `Sites web, systèmes pour entreprises et IA qui automatise des processus. ${years} ans d'expérience, pour des entreprises du monde entier.`,
     keywords: [
       "Lucas Riera",
       "product engineer",
-      "AI trust engineer",
-      "audit IA",
-      "securite IA",
+      "systemes pour entreprises",
+      "automatisation de processus",
+      "automatisation IA entreprise",
+      "implementation IA entreprise",
+      "systemes sur mesure",
       "developpeur logiciel",
       "developpeur web freelance",
       "developpeur full stack",

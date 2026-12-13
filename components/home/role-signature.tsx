@@ -1,4 +1,8 @@
-const ROLE = "AI Product Engineer";
+const ROLE_BY_LOCALE = {
+  es: "Desarrollador Web",
+  en: "Web Developer",
+  fr: "Développeur Web",
+} as const;
 
 /**
  * The role reads as a line being typed into a terminal rather than a badge:
@@ -10,7 +14,14 @@ const ROLE = "AI Product Engineer";
  * important page of the site, for an effect keyframes handle on their own — and
  * it lets this stay a server component.
  */
-export function RoleSignature({ delay = 0 }: { delay?: number }) {
+export function RoleSignature({
+  delay = 0,
+  locale = "es",
+}: {
+  delay?: number;
+  locale?: keyof typeof ROLE_BY_LOCALE;
+}) {
+  const ROLE = ROLE_BY_LOCALE[locale];
   const letters = ROLE.split("");
   const perLetter = 0.035;
   const settled = delay + letters.length * perLetter;

@@ -37,7 +37,7 @@ export const projects: Project[] = [
     year: 2026,
     appCategory: "EducationalApplication",
     description: {
-      es: "Escuela online bilingüe (ES/EN) de inteligencia artificial para principiantes absolutos. Aprendé a usar ChatGPT, Claude y Gemini en tu día a día con currículum vivo, certificados y comunidad.",
+      es: "Escuela online bilingüe (ES/EN) de inteligencia artificial para principiantes absolutos. Aprende a usar ChatGPT, Claude y Gemini en tu día a día con currículum vivo, certificados y comunidad.",
       en: "Bilingual (ES/EN) online AI school for absolute beginners. Learn to use ChatGPT, Claude and Gemini in everyday life with a living curriculum, certificates and community.",
     },
     longDescription: {

@@ -3,9 +3,9 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   const yearsExp = new Date().getFullYear() - 2020;
   return {
-    name: "Lucas Riera — Product Engineer",
+    name: "Lucas Riera — Web, Systems & AI",
     short_name: "Lucas Riera",
-    description: `AI Product Engineer. ${yearsExp} years building software, three of them at United Airlines.`,
+    description: `Websites, business systems and AI automation. ${yearsExp} years building software, three of them at United Airlines.`,
     start_url: "/",
     display: "standalone",
     background_color: "#000000",

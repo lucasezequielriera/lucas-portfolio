@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Terminal, Layers, Palette } from "lucide-react";
+import { Terminal, Sparkles, Compass } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { landingEntries } from "@/lib/seo-landings";
 
@@ -14,8 +14,8 @@ export function ServicesPanel({ locale }: { locale: Locale }) {
 
   const cards = [
     { href: `/${locale}/services/${webappsSlug}`, icon: Terminal, color: "cyan", title: t.services.saasTitle, desc: t.services.saasDescription },
-    { href: `/${locale}/services/${aiSlug}`, icon: Layers, color: "violet", title: t.services.systemsTitle, desc: t.services.systemsDescription },
-    { href: `/${locale}/services/${consultingSlug}`, icon: Palette, color: "fuchsia", title: t.services.websTitle, desc: t.services.websDescription },
+    { href: `/${locale}/services/${aiSlug}`, icon: Sparkles, color: "violet", title: t.services.systemsTitle, desc: t.services.systemsDescription },
+    { href: `/${locale}/services/${consultingSlug}`, icon: Compass, color: "fuchsia", title: t.services.websTitle, desc: t.services.websDescription },
   ] as const;
 
   const cardStyle = {

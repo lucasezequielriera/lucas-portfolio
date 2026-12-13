@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Terminal, Sparkles, Compass, Globe } from "lucide-react";
 import { AnimatedCounter } from "./animated-counter";
 import { RoleSignature } from "./role-signature";
 import { SocialLinks } from "./social-links";
 import { useContactDrawer } from "@/components/contact/contact-drawer-context";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { projects } from "@/lib/projects";
+import { landingEntries } from "@/lib/seo-landings";
 
 /**
  * Reveals the headline word by word. The stagger is a CSS delay rather than an
@@ -59,6 +60,33 @@ export function HomeView({ locale }: { locale: Locale }) {
   const yearsOfExperience = new Date().getFullYear() - 2020;
   const wordCount = t.hero.h1.trim().split(" ").length;
 
+  const webapps = landingEntries.find((e) => e.id === "webapps")!;
+  const ai = landingEntries.find((e) => e.id === "ai")!;
+  const consulting = landingEntries.find((e) => e.id === "consulting")!;
+  const remote = landingEntries.find((e) => e.id === "remote")!;
+  const remoteHourLabel =
+    locale === "es" ? "Desde 30 USD/hora" : locale === "fr" ? "À partir de 30 $ USD/heure" : "From $30 USD/hour";
+
+  const shortLabel = {
+    webapps: "Web",
+    ai: locale === "en" ? "AI" : "IA",
+    consulting: locale === "es" ? "Consultoría" : locale === "fr" ? "Conseil" : "Consulting",
+    remote: locale === "es" ? "Remoto" : "Remote",
+  };
+
+  const priceItems = [
+    { entry: webapps, icon: Terminal, label: t.services.saasTitle, shortLabel: shortLabel.webapps, price: webapps.priceLabel[locale] },
+    { entry: ai, icon: Sparkles, label: t.services.systemsTitle, shortLabel: shortLabel.ai, price: ai.priceLabel[locale] },
+    { entry: consulting, icon: Compass, label: t.services.websTitle, shortLabel: shortLabel.consulting, price: consulting.priceLabel[locale] },
+    {
+      entry: remote,
+      icon: Globe,
+      label: locale === "es" ? "Freelance remoto" : locale === "fr" ? "Freelance remote" : "Remote freelance",
+      shortLabel: shortLabel.remote,
+      price: remoteHourLabel,
+    },
+  ];
+
   return (
     <div className="relative flex h-screen-dvh flex-col overflow-hidden">
       <main
@@ -66,7 +94,7 @@ export function HomeView({ locale }: { locale: Locale }) {
         className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 text-center"
       >
         <div className="mb-7">
-          <RoleSignature delay={0.15} />
+          <RoleSignature delay={0.15} locale={locale} />
         </div>
 
         <h1 className="max-w-4xl font-[family-name:var(--font-display)] text-[2.5rem] font-bold leading-[1.04] tracking-[-0.03em] text-white sm:text-5xl lg:text-7xl">
@@ -105,8 +133,27 @@ export function HomeView({ locale }: { locale: Locale }) {
         </div>
 
         <div
-          className="animate-hero-rise mt-12 grid w-full max-w-sm grid-cols-3 items-start gap-2 font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.12em] text-white/35 sm:mt-14 sm:flex sm:w-auto sm:max-w-none sm:items-center sm:gap-6 sm:text-xs sm:tracking-[0.15em]"
-          style={{ animationDelay: "1.3s" }}
+          className="animate-hero-rise mt-6 grid w-full max-w-xs grid-cols-2 gap-1.5 sm:w-auto sm:max-w-none sm:flex sm:flex-wrap sm:justify-center"
+          style={{ animationDelay: "1.2s" }}
+        >
+          {priceItems.map(({ entry, icon: Icon, label, shortLabel, price }) => (
+            <Link
+              key={entry.id}
+              href={`/${locale}/services/${entry.slug[locale]}`}
+              aria-label={`${label}: ${price}`}
+              className="inline-flex min-h-[2rem] items-center justify-center gap-1 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-2 py-1 text-center font-[family-name:var(--font-geist-mono)] text-[0.56rem] leading-tight text-cyan-200 transition hover:border-cyan-300/60 hover:bg-cyan-300/20 sm:min-h-0 sm:gap-1.5 sm:whitespace-nowrap sm:px-3 sm:py-1.5 sm:text-xs"
+            >
+              <Icon className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span className="text-white/55">{shortLabel}</span>
+              <span className="text-cyan-300/30">·</span>
+              {price}
+            </Link>
+          ))}
+        </div>
+
+        <div
+          className="animate-hero-rise mt-5 grid w-full max-w-sm grid-cols-3 items-start gap-2 font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.12em] text-white/35 sm:mt-7 sm:flex sm:w-auto sm:max-w-none sm:items-center sm:gap-6 sm:text-xs sm:tracking-[0.15em]"
+          style={{ animationDelay: "1.35s" }}
         >
           <span className="text-balance">
             <AnimatedCounter end={yearsOfExperience} />
@@ -124,7 +171,7 @@ export function HomeView({ locale }: { locale: Locale }) {
           </span>
         </div>
 
-        <div className="animate-hero-rise mt-7 sm:mt-8" style={{ animationDelay: "1.45s" }}>
+        <div className="animate-hero-rise mt-5 sm:mt-6" style={{ animationDelay: "1.45s" }}>
           <SocialLinks />
         </div>
       </main>

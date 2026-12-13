@@ -31,6 +31,9 @@ export function ServiceLandingView({
             {entry.title[loc].replace(" | Lucas Riera", "")}
           </h1>
           <p className="max-w-2xl text-sm text-white/50 sm:text-base">{entry.intro[loc]}</p>
+          <p className="inline-flex w-fit items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 px-3.5 py-1.5 font-[family-name:var(--font-geist-mono)] text-xs text-cyan-200">
+            {entry.priceLabel[loc]}
+          </p>
         </div>
 
         <div className="min-h-0 flex-1 space-y-4 overflow-y-auto">
@@ -44,6 +47,20 @@ export function ServiceLandingView({
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl sm:p-6">
+            <h2 className="text-lg font-semibold sm:text-xl">
+              {loc === "es" ? "Preguntas frecuentes" : loc === "fr" ? "Questions fréquentes" : "Frequently asked questions"}
+            </h2>
+            <dl className="mt-3 space-y-4">
+              {entry.faq[loc].map((item) => (
+                <div key={item.q}>
+                  <dt className="text-sm font-medium text-white">{item.q}</dt>
+                  <dd className="mt-1 text-sm text-white/60">{item.a}</dd>
+                </div>
+              ))}
+            </dl>
           </section>
 
           <section className="rounded-2xl border border-white/15 bg-white/[0.05] p-5 backdrop-blur-xl sm:p-6">

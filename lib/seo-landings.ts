@@ -1,6 +1,8 @@
 export type LandingLocale = "es" | "en" | "fr";
 export type LandingId = "webapps" | "ai" | "consulting" | "remote";
 
+export type FaqItem = { q: string; a: string };
+
 export type LandingEntry = {
   id: LandingId;
   slug: Record<LandingLocale, string>;
@@ -10,6 +12,13 @@ export type LandingEntry = {
   h2: Record<LandingLocale, string>;
   bulletPoints: Record<LandingLocale, string[]>;
   keywords: Record<LandingLocale, string[]>;
+  faq: Record<LandingLocale, FaqItem[]>;
+  /** Lowest entry price, used both for the on-page badge and the schema.org Offer. */
+  priceUSD: number;
+  priceUnit: "project" | "hour";
+  /** Only set for the remote service, which also quotes a full-time monthly rate. */
+  priceUSDMonthly?: number;
+  priceLabel: Record<LandingLocale, string>;
 };
 
 export const landingEntries: LandingEntry[] = [
@@ -74,6 +83,69 @@ export const landingEntries: LandingEntry[] = [
         "application web sur mesure",
       ],
     },
+    faq: {
+      es: [
+        {
+          q: "¿Cuánto cuesta una aplicación web a medida?",
+          a: "Arranca desde 150 USD. Para algo más grande, con varias piezas como pagos o paneles de administración, el precio sube según el alcance, pero te paso el número concreto antes de empezar, no al final.",
+        },
+        {
+          q: "¿Cuánto tarda el desarrollo?",
+          a: "Un sitio simple puede estar en semanas; una plataforma con varias piezas (auth, base de datos, pagos) lleva más tiempo. Te doy un plazo concreto apenas sé qué vamos a construir, con fechas intermedias para que veas avance real.",
+        },
+        {
+          q: "¿Qué diferencia hay entre usar una plantilla y una aplicación a medida?",
+          a: "Una plantilla resuelve rápido el 80% genérico. El problema aparece cuando necesitas algo que la plantilla no previó: ahí es cuando la gente me contrata. Una aplicación a medida se diseña alrededor de cómo trabaja tu negocio, no al revés.",
+        },
+        {
+          q: "¿Trabajas con empresas fuera de España?",
+          a: "Sí. Trabajo en remoto con clientes en España, Argentina, Estados Unidos y Francia.",
+        },
+      ],
+      en: [
+        {
+          q: "How much does a custom web application cost?",
+          a: "Starts at $150 USD. For something bigger, with payments or an admin panel, the price goes up with scope, but you get a concrete number before we start, not at the end.",
+        },
+        {
+          q: "How long does development take?",
+          a: "A simple site can be ready in weeks; a platform with several moving pieces (auth, database, payments) takes longer. I give you a concrete timeline once I know what we're building, with milestones along the way so you see real progress.",
+        },
+        {
+          q: "What's the difference between a template and a custom application?",
+          a: "A template solves the generic 80% fast. The problem shows up when you need something the template didn't plan for — that's usually when people come to me. A custom application is designed around how your business works, not the other way around.",
+        },
+        {
+          q: "Do you work with companies outside Spain?",
+          a: "Yes. I work remotely with clients in Spain, Argentina, the United States and France.",
+        },
+      ],
+      fr: [
+        {
+          q: "Combien coute une application web sur mesure ?",
+          a: "À partir de 150 $ USD. Pour quelque chose de plus grand, avec des paiements ou un panneau d'administration, le prix augmente selon l'ampleur, mais vous avez un chiffre concret avant de commencer, pas à la fin.",
+        },
+        {
+          q: "Combien de temps prend le développement ?",
+          a: "Un site simple peut être prêt en quelques semaines ; une plateforme avec plusieurs briques (authentification, base de données, paiements) prend plus de temps. Je vous donne un délai concret une fois que je sais ce qu'on construit, avec des étapes intermédiaires pour voir une vraie progression.",
+        },
+        {
+          q: "Quelle différence entre un template et une application sur mesure ?",
+          a: "Un template résout rapidement les 80% génériques. Le problème apparaît quand vous avez besoin de quelque chose que le template n'a pas prévu — c'est en général là qu'on me contacte. Une application sur mesure est conçue autour de votre façon de travailler, pas l'inverse.",
+        },
+        {
+          q: "Travaillez-vous avec des entreprises hors d'Espagne ?",
+          a: "Oui. Je travaille en remote avec des clients en Espagne, en Argentine, aux États-Unis et en France.",
+        },
+      ],
+    },
+    priceUSD: 150,
+    priceUnit: "project",
+    priceLabel: {
+      es: "Desde 150 USD",
+      en: "From $150 USD",
+      fr: "À partir de 150 $ USD",
+    },
   },
   {
     id: "ai",
@@ -123,6 +195,81 @@ export const landingEntries: LandingEntry[] = [
       es: ["soluciones IA", "automatizacion con IA", "consultor IA"],
       en: ["AI consultant", "AI solutions developer", "AI automation"],
       fr: ["consultant IA", "solutions IA entreprise", "automatisation IA"],
+    },
+    faq: {
+      es: [
+        {
+          q: "¿Cuánto cuesta una solución con IA?",
+          a: "Arranca desde 50 USD para una integración puntual. Un asistente interno completo o un modelo metido dentro del producto cuesta más según el alcance, pero te paso el número exacto después de ver qué necesitas.",
+        },
+        {
+          q: "¿Qué tipo de proyectos de IA haces?",
+          a: "Desde meter un asistente dentro de un producto (como el tutor de WebEducationLab o los planes que genera FitPlan AI) hasta automatizar un proceso interno que hoy hace alguien a mano. Lo decido según dónde ahorra horas de verdad, no según lo que esté de moda.",
+        },
+        {
+          q: "¿Necesito ya tener una web o sistema para sumar IA?",
+          a: "No. Puedo construir el producto desde cero con la IA integrada, o sumarla a algo que ya tienes funcionando.",
+        },
+        {
+          q: "¿Qué modelos o herramientas de IA usas?",
+          a: "Principalmente OpenAI, y herramientas como Claude Code, Cursor, n8n y Make según lo que haga falta automatizar.",
+        },
+        {
+          q: "¿Cómo sé si mi empresa realmente necesita IA o es solo una moda?",
+          a: "Si tienes un proceso repetitivo que alguien hace a mano todos los días, probablemente sí. Si lo que buscas es poder decir que 'usas IA', te lo voy a decir de frente: eso no te lo recomiendo.",
+        },
+      ],
+      en: [
+        {
+          q: "How much does an AI solution cost?",
+          a: "Starts at $50 USD for a single integration. A full internal assistant or a model built into the product costs more depending on scope, but you get the exact number after I see what you need.",
+        },
+        {
+          q: "What kind of AI projects do you build?",
+          a: "Everything from putting an assistant inside a product (like WebEducationLab's tutor or the plans FitPlan AI generates) to automating an internal process someone currently does by hand. I decide based on where it actually saves hours, not on what's trendy.",
+        },
+        {
+          q: "Do I need an existing website or system to add AI to it?",
+          a: "No. I can build the product from scratch with AI built in, or add it to something you already have running.",
+        },
+        {
+          q: "Which AI models or tools do you use?",
+          a: "Mainly OpenAI, plus tools like Claude Code, Cursor, n8n and Make depending on what needs automating.",
+        },
+        {
+          q: "How do I know if my company actually needs AI or if it's just hype?",
+          a: "If you have a repetitive process someone does by hand every day, probably yes. If what you're after is being able to say you 'use AI', I'll tell you straight: I wouldn't recommend that.",
+        },
+      ],
+      fr: [
+        {
+          q: "Combien coûte une solution IA ?",
+          a: "À partir de 50 $ USD pour une intégration ponctuelle. Un assistant interne complet ou un modèle intégré au produit coûte plus cher selon l'ampleur, mais vous avez le chiffre exact une fois que j'ai vu ce dont vous avez besoin.",
+        },
+        {
+          q: "Quel type de projets IA réalisez-vous ?",
+          a: "De l'intégration d'un assistant dans un produit (comme le tuteur de WebEducationLab ou les plans générés par FitPlan AI) à l'automatisation d'un processus interne qu'une personne fait aujourd'hui à la main. Je décide selon l'endroit où ça fait vraiment gagner des heures, pas selon la mode.",
+        },
+        {
+          q: "Dois-je déjà avoir un site ou un système pour ajouter de l'IA ?",
+          a: "Non. Je peux construire le produit depuis zéro avec l'IA intégrée, ou l'ajouter à quelque chose que vous avez déjà en fonctionnement.",
+        },
+        {
+          q: "Quels modèles ou outils d'IA utilisez-vous ?",
+          a: "Principalement OpenAI, plus des outils comme Claude Code, Cursor, n8n et Make selon ce qu'il faut automatiser.",
+        },
+        {
+          q: "Comment savoir si mon entreprise a vraiment besoin d'IA ou si c'est juste une mode ?",
+          a: "Si vous avez un processus répétitif qu'une personne fait à la main tous les jours, probablement oui. Si ce que vous cherchez c'est pouvoir dire que vous « utilisez l'IA », je vous le dirai franchement : je ne vous le recommande pas.",
+        },
+      ],
+    },
+    priceUSD: 50,
+    priceUnit: "project",
+    priceLabel: {
+      es: "Desde 50 USD",
+      en: "From $50 USD",
+      fr: "À partir de 50 $ USD",
     },
   },
   {
@@ -174,6 +321,81 @@ export const landingEntries: LandingEntry[] = [
       en: ["technical consultant", "software architecture consulting", "code audit"],
       fr: ["conseil logiciel", "consultant technique", "architecture logicielle"],
     },
+    faq: {
+      es: [
+        {
+          q: "¿Cuánto cuesta una consultoría?",
+          a: "Arranca desde 30 USD. Una revisión puntual de arquitectura o rendimiento se cobra desde ese piso; un acompañamiento más seguido se acuerda aparte.",
+        },
+        {
+          q: "¿Para qué sirve una consultoría técnica si ya tengo un equipo de desarrollo?",
+          a: "Para tener una segunda opinión sin el sesgo de quien escribió el código. Suele servir antes de una decisión cara de revertir: cambiar de arquitectura, migrar de base de datos, escalar a mucho más tráfico.",
+        },
+        {
+          q: "¿Cómo es el proceso?",
+          a: "Reviso el código y la arquitectura, te muestro qué parte va a doler en seis meses y qué conviene hacer ahora, con un plan concreto y, cuando aplica, números de rendimiento antes y después.",
+        },
+        {
+          q: "¿Hacés auditorías puntuales o solo consultoría continua?",
+          a: "Las dos. Una revisión puntual antes de una decisión importante, o acompañamiento más seguido si tu equipo está creciendo.",
+        },
+        {
+          q: "¿Qué pasa si revisan todo y está bien?",
+          a: "Te lo digo igual. No voy a inventar problemas para justificar el servicio.",
+        },
+      ],
+      en: [
+        {
+          q: "How much does consulting cost?",
+          a: "Starts at $30 USD. A one-off architecture or performance review is billed from that floor; more regular involvement is agreed on separately.",
+        },
+        {
+          q: "What's the point of technical consulting if I already have a dev team?",
+          a: "Getting a second opinion without the bias of whoever wrote the code. It's usually worth it before a decision that's expensive to undo: changing architecture, migrating databases, scaling to a lot more traffic.",
+        },
+        {
+          q: "What does the process look like?",
+          a: "I review the code and architecture, show you which part is going to hurt in six months and what's worth doing now, with a concrete plan and, when it applies, performance numbers before and after.",
+        },
+        {
+          q: "Do you do one-off audits or only ongoing consulting?",
+          a: "Both. A one-off review before a big decision, or more regular involvement if your team is growing.",
+        },
+        {
+          q: "What happens if you review everything and it's fine?",
+          a: "I'll tell you that too. I'm not going to invent problems to justify the service.",
+        },
+      ],
+      fr: [
+        {
+          q: "Combien coûte le conseil technique ?",
+          a: "À partir de 30 $ USD. Une revue ponctuelle d'architecture ou de performance est facturée à partir de ce tarif ; un accompagnement plus régulier se discute séparément.",
+        },
+        {
+          q: "A quoi sert le conseil technique si j'ai déjà une équipe de développement ?",
+          a: "A avoir un deuxième avis sans le biais de la personne qui a écrit le code. C'est surtout utile avant une décision coûteuse à annuler : changer d'architecture, migrer de base de données, passer à beaucoup plus de trafic.",
+        },
+        {
+          q: "Comment se déroule le processus ?",
+          a: "Je passe en revue le code et l'architecture, je vous montre quelle partie va poser problème dans six mois et ce qu'il vaut mieux faire maintenant, avec un plan concret et, quand c'est pertinent, des chiffres de performance avant et après.",
+        },
+        {
+          q: "Faites-vous des audits ponctuels ou seulement du conseil continu ?",
+          a: "Les deux. Une revue ponctuelle avant une décision importante, ou un accompagnement plus régulier si votre équipe grandit.",
+        },
+        {
+          q: "Que se passe-t-il si tout est en ordre ?",
+          a: "Je vous le dis quand même. Je n'invente pas de problèmes pour justifier le service.",
+        },
+      ],
+    },
+    priceUSD: 30,
+    priceUnit: "project",
+    priceLabel: {
+      es: "Desde 30 USD",
+      en: "From $30 USD",
+      fr: "À partir de 30 $ USD",
+    },
   },
   {
     id: "remote",
@@ -223,6 +445,70 @@ export const landingEntries: LandingEntry[] = [
       es: ["programador freelance remoto", "desarrollador remoto", "freelance software"],
       en: ["remote freelance developer", "hire software developer", "remote full stack developer"],
       fr: ["developpeur freelance remote", "developpeur logiciel freelance", "hire remote developer"],
+    },
+    faq: {
+      es: [
+        {
+          q: "¿En qué husos horarios trabajas?",
+          a: "Estoy en Madrid, pero viví en 16 países y ya coordiné con equipos en América y Europa. Si tu horario tiene al menos un par de horas de superposición con el mío, funciona.",
+        },
+        {
+          q: "¿Facturas por hora o por proyecto?",
+          a: "30 USD la hora, o 5.000 USD el mes si es full-time. Lo ajustamos según cómo te convenga facturar a ti.",
+        },
+        {
+          q: "¿Te sumas a un equipo que ya existe o trabajas en proyectos independientes?",
+          a: "Las dos cosas. Me puedo sumar al equipo que ya tienes, o hacerme cargo de un proyecto de punta a punta.",
+        },
+        {
+          q: "¿Qué pasa si el alcance cambia a mitad de camino?",
+          a: "Pasa casi siempre. Lo conversamos y ajustamos plazo o presupuesto antes de seguir, no después.",
+        },
+      ],
+      en: [
+        {
+          q: "What time zones do you work in?",
+          a: "I'm based in Madrid, but I've lived in 16 countries and already coordinated with teams across the Americas and Europe. If your schedule overlaps mine by even a couple of hours, it works.",
+        },
+        {
+          q: "Do you bill hourly or per project?",
+          a: "$30 USD per hour, or $5,000 USD per month for full-time. We adjust it to whatever billing setup works for you.",
+        },
+        {
+          q: "Do you join an existing team or work on independent projects?",
+          a: "Both. I can join the team you already have, or own a project end to end.",
+        },
+        {
+          q: "What happens if the scope changes halfway through?",
+          a: "It almost always does. We talk about it and adjust the timeline or budget before continuing, not after.",
+        },
+      ],
+      fr: [
+        {
+          q: "Dans quels fuseaux horaires travaillez-vous ?",
+          a: "Je suis basé à Madrid, mais j'ai vécu dans 16 pays et j'ai déjà coordonné avec des équipes en Amérique et en Europe. Si votre emploi du temps chevauche le mien d'au moins quelques heures, ça fonctionne.",
+        },
+        {
+          q: "Facturez-vous à l'heure ou au projet ?",
+          a: "30 $ USD de l'heure, ou 5 000 $ USD par mois en full-time. On l'ajuste selon ce qui vous convient le mieux.",
+        },
+        {
+          q: "Rejoignez-vous une équipe existante ou travaillez-vous sur des projets indépendants ?",
+          a: "Les deux. Je peux rejoindre l'équipe que vous avez déjà, ou prendre en charge un projet de bout en bout.",
+        },
+        {
+          q: "Que se passe-t-il si le périmètre change en cours de route ?",
+          a: "Ça arrive presque toujours. On en discute et on ajuste le délai ou le budget avant de continuer, pas après.",
+        },
+      ],
+    },
+    priceUSD: 30,
+    priceUnit: "hour",
+    priceUSDMonthly: 5000,
+    priceLabel: {
+      es: "30 USD/hora · 5.000 USD/mes",
+      en: "$30/hour · $5,000/month",
+      fr: "30 $ USD/heure · 5 000 $ USD/mois",
     },
   },
 ];

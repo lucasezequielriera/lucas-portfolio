@@ -13,7 +13,6 @@ export interface Dictionary {
     stack: string;
     sobreMi: string;
     proyectos: string;
-    herramientas: string;
     contacto: string;
     openMenu: string;
     closeMenu: string;
@@ -59,6 +58,7 @@ export interface Dictionary {
     years3: string;
     years2: string;
     year1: string;
+    months: string;
     present: string;
     srDescription: string;
   };
@@ -209,7 +209,6 @@ const es: Dictionary = {
     stack: "Stack",
     sobreMi: "Sobre mí",
     proyectos: "Proyectos",
-    herramientas: "Herramientas",
     contacto: "Contacto",
     openMenu: "Abrir menú de navegación",
     closeMenu: "Cerrar menú de navegación",
@@ -260,6 +259,7 @@ const es: Dictionary = {
     years3: "3 años",
     years2: "2 años",
     year1: "1 año",
+    months: "Meses",
     present: "hoy",
     srDescription:
       "Línea de tiempo profesional mostrando experiencia laboral desde 2019 hasta la actualidad.",
@@ -351,7 +351,7 @@ const es: Dictionary = {
   about: {
     badge: "Sobre mí",
     title: "Dónde estuve y con qué trabajo.",
-    subtitle: "Cinco empresas, seis productos propios y bastante código corriendo en producción.",
+    subtitle: "Seis empresas, seis productos propios y bastante código corriendo en producción.",
     tabExperience: "Experiencia",
     tabStack: "Stack",
     tabServices: "Servicios",
@@ -482,7 +482,6 @@ const en: Dictionary = {
     stack: "Stack",
     sobreMi: "About",
     proyectos: "Projects",
-    herramientas: "Tools",
     contacto: "Contact",
     openMenu: "Open navigation menu",
     closeMenu: "Close navigation menu",
@@ -533,6 +532,7 @@ const en: Dictionary = {
     years3: "3 years",
     years2: "2 years",
     year1: "1 year",
+    months: "Months",
     present: "now",
     srDescription:
       "Professional timeline showing work experience from 2019 to present.",
@@ -624,7 +624,7 @@ const en: Dictionary = {
   about: {
     badge: "About me",
     title: "Where I've been and what I work with.",
-    subtitle: "Five companies, six products of my own and a fair amount of code running in production.",
+    subtitle: "Six companies, six products of my own and a fair amount of code running in production.",
     tabExperience: "Experience",
     tabStack: "Stack",
     tabServices: "Services",
@@ -744,7 +744,6 @@ const fr: Dictionary = {
     stack: "Stack",
     sobreMi: "À propos",
     proyectos: "Projets",
-    herramientas: "Outils",
     contacto: "Contact",
     openMenu: "Ouvrir le menu de navigation",
     closeMenu: "Fermer le menu de navigation",
@@ -866,7 +865,7 @@ const fr: Dictionary = {
   about: {
     badge: "À propos",
     title: "Où j'ai été et avec quoi je travaille.",
-    subtitle: "Cinq entreprises, six produits à moi et pas mal de code qui tourne en production.",
+    subtitle: "Six entreprises, six produits à moi et pas mal de code qui tourne en production.",
     tabExperience: "Experience",
     tabStack: "Stack",
     tabServices: "Services",

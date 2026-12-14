@@ -21,12 +21,16 @@ export function ExperiencePanel({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
   const prefersReduced = useReducedMotion();
 
+  // widthPct/leftPct still place each bar at its real chronological spot
+  // (scaled by 7/8 from the original sevenths to make room for an eighth
+  // entry); only the list order below is newest-first.
   const entries: Entry[] = [
-    { name: "ITAcademy", period: "2019–2021", duration: t.experience.years3, widthPct: 42.86, leftPct: 0, color: "cyan", bar: "bg-white/[0.07] border-white/20", text: "text-white/70" },
-    { name: "Terrand", period: "2021–2023", duration: t.experience.years2, widthPct: 28.57, leftPct: 28.57, color: "violet", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/terrand_logo.jpeg", href: "https://www.terrand.app/" },
-    { name: "YPF", period: "2023–2024", duration: t.experience.years2, widthPct: 28.57, leftPct: 57.14, color: "fuchsia", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/ypf-logo.jpeg", href: "https://www.ypf.com/" },
-    { name: "United Airlines", period: "2022–2025", duration: t.experience.years3, widthPct: 42.86, leftPct: 42.86, color: "cyan", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/united-logo.jpeg", href: "https://www.united.com/es/us/" },
-    { name: "Synapsis", period: `2025–${t.experience.present}`, duration: t.experience.year1, widthPct: 14.29, leftPct: 85.71, color: "violet", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/synapsis-logo.png", href: "https://www.synapsis.team" },
+    { name: "Scalian Spain", period: `2026–${t.experience.present}`, duration: t.experience.months, widthPct: 15, leftPct: 85, color: "fuchsia", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/scalian-logo.png", href: "https://www.scalian-spain.es" },
+    { name: "Synapsis", period: "2025–2026", duration: t.experience.years2, widthPct: 15, leftPct: 70, color: "violet", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/synapsis-logo.png", href: "https://www.synapsis.team" },
+    { name: "United Airlines", period: "2022–2025", duration: t.experience.years3, widthPct: 32.5, leftPct: 37.5, color: "cyan", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/united-logo.jpeg", href: "https://www.united.com/es/us/" },
+    { name: "YPF", period: "2023–2024", duration: t.experience.years2, widthPct: 25, leftPct: 50, color: "fuchsia", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/ypf-logo.jpeg", href: "https://www.ypf.com/" },
+    { name: "Terrand", period: "2021–2023", duration: t.experience.years2, widthPct: 25, leftPct: 25, color: "violet", bar: "bg-white/[0.07] border-white/20", text: "text-white/70", logo: "/terrand_logo.jpeg", href: "https://www.terrand.app/" },
+    { name: "ITAcademy", period: "2019–2021", duration: t.experience.years3, widthPct: 37.5, leftPct: 0, color: "cyan", bar: "bg-white/[0.07] border-white/20", text: "text-white/70" },
   ];
 
   return (

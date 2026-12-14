@@ -19,23 +19,21 @@ for the other locales.
   build with, the services I offer, and references from people I've worked with.
 - [Projects](https://www.lucasriera.com/en/proyectos): six products, each with
   the problem it solves, how I solved it and the technologies used.
-- [Tools](https://www.lucasriera.com/en/herramientas): a CV generator that
-  rewrites a résumé into an ATS-friendly PDF.
 
 ## Case studies
 
-- [Kolibrí](https://www.lucasriera.com/en/proyectos/kolibri): bilingual online
-  AI school. Next.js, Supabase, Stripe, PostHog.
-- [WebFinanceLab](https://www.lucasriera.com/en/proyectos/webfinancelab):
-  personal finance platform. React, Node.js, Firebase.
 - [FitPlan AI](https://www.lucasriera.com/en/proyectos/fitplan-ai): AI-generated
   training and nutrition plans. Next.js, OpenAI, PostgreSQL.
+- [Sandra Lorden](https://www.lucasriera.com/en/proyectos/sandra-lorden):
+  portfolio site. Next.js, Tailwind CSS, Framer Motion.
+- [Kolibrí](https://www.lucasriera.com/en/proyectos/kolibri): bilingual online
+  AI school. Next.js, Supabase, Stripe, PostHog.
 - [WebEducationLab](https://www.lucasriera.com/en/proyectos/webeducationlab):
   education platform with an AI tutor. Next.js, TypeScript, Firebase.
 - [Synapsis](https://www.lucasriera.com/en/proyectos/synapsis): team
   collaboration platform. React, Node.js, MongoDB.
-- [Sandra Lorden](https://www.lucasriera.com/en/proyectos/sandra-lorden):
-  portfolio site. Next.js, Tailwind CSS, Framer Motion.
+- [WebFinanceLab](https://www.lucasriera.com/en/proyectos/webfinancelab):
+  personal finance platform. React, Node.js, Firebase.
 
 ## Services
 

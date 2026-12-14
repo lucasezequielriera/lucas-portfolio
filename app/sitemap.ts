@@ -44,7 +44,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entry((l) => `/${l}`, { priority: byLocale(1, 0.9) }),
     ...entry((l) => `/${l}/sobre-mi`, { priority: byLocale(0.85, 0.8) }),
     ...entry((l) => `/${l}/proyectos`, { priority: byLocale(0.8, 0.75) }),
-    ...entry((l) => `/${l}/herramientas`, { priority: byLocale(0.8, 0.75) }),
 
     ...projects.flatMap((p) =>
       entry((l) => `/${l}/proyectos/${p.slug}`, {

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
-import { Home, Fingerprint, LayoutGrid, Wrench, MessageCircle } from "lucide-react";
+import { Home, Fingerprint, LayoutGrid, MessageCircle } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { useContactDrawer } from "@/components/contact/contact-drawer-context";
 import { Logo } from "@/components/brand/logo";
@@ -22,7 +22,6 @@ export function DockNav({ locale }: { locale: Locale }) {
     { key: "home", href: `/${locale}`, label: homeLabel, icon: Home },
     { key: "about", href: `/${locale}/sobre-mi`, label: t.nav.sobreMi, icon: Fingerprint },
     { key: "work", href: `/${locale}/proyectos`, label: t.nav.proyectos, icon: LayoutGrid },
-    { key: "tools", href: `/${locale}/herramientas`, label: t.nav.herramientas, icon: Wrench },
   ];
 
   const isActive = (href: string) => pathname === href;

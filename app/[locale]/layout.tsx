@@ -34,6 +34,7 @@ export async function generateMetadata({
         es: "/es",
         en: "/en",
         fr: "/fr",
+        "x-default": "/es",
       },
     },
     openGraph: {
@@ -48,7 +49,7 @@ export async function generateMetadata({
           url: "/og-image.png",
           width: 1200,
           height: 630,
-          alt: "Lucas Riera - Product Engineer",
+          alt: "Lucas Riera",
         },
       ],
     },

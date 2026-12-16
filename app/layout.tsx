@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "Lucas Riera — Product Engineer",
+    default: "Lucas Riera",
     template: "%s | Lucas Riera",
   },
 };

@@ -44,6 +44,10 @@ export interface Dictionary {
     statCountries: string;
     statLived: string;
   };
+  homeIntro: {
+    title: string;
+    paragraphs: string[];
+  };
   works: {
     label: string;
     title: string;
@@ -219,12 +223,12 @@ const es: Dictionary = {
   hero: {
     badge: "Product Engineer con IA · Madrid · Remoto",
     location: "España",
-    h1: "Hago páginas web y sistemas",
-    h1Accent: " y les meto IA para automatizar lo que te quita tiempo.",
+    h1: "Hago páginas web y sistemas para negocios,",
+    h1Accent: " e implemento IA para automatizar los procesos.",
     description: (years) =>
       `${years} años construyendo software. Ahora me estoy metiendo en auditoría y seguridad de sistemas de IA.`,
-    pitch: (years) =>
-      `${years} años construyendo páginas web, sistemas e IA para negocios.`,
+    pitch: () =>
+      "Desde 2020 construyendo reputación profesional nacional e internacional.",
     showcaseLabel: "Proyectos destacados",
     ctaPrimary: "Ver lo que construí",
     ctaSecondary: "Escríbeme",
@@ -242,6 +246,15 @@ const es: Dictionary = {
     statCreated: " productos",
     statCountries: "vividos",
     statLived: " países",
+  },
+  homeIntro: {
+    title: "Páginas web, sistemas e IA para negocios",
+    paragraphs: [
+      "Trabajo con empresas en España, Argentina, Estados Unidos y Francia. Desde 2020 hago páginas web y sistemas a medida, e implemento inteligencia artificial para automatizar procesos que hoy hace alguien a mano. El encargo habitual es una herramienta interna, una plataforma con usuarios o una web que se quedó corta con una plantilla.",
+      "Una página o un sistema arranca en 350 USD. Entra la base de datos, las pantallas y la lógica del negocio. Si hace falta cobrar, un panel de administración o cuentas de usuario, el alcance crece y el precio se cierra antes de empezar. El código queda en un repositorio tuyo y el producto, online.",
+      "Automatizar un proceso con IA arranca en 50 USD cuando es una pieza concreta: un asistente sobre la documentación de la empresa, un flujo que clasifica mensajes, o un paso que hoy alguien copia de un sitio a otro. La consultoría técnica, para revisar arquitectura o rendimiento antes de una decisión cara, arranca en 30 USD. En remoto trabajo por horas, desde 30 USD, o a tiempo completo dentro de un equipo.",
+      "Un sitio simple puede estar en semanas. Una plataforma con cuentas, base de datos y pagos lleva más. En la primera conversación digo qué entra, qué queda fuera, cuánto cuesta y en qué fecha se ve algo funcionando. Los productos que ya están online están en la página de proyectos. El recorrido laboral, con United Airlines, YPF, Synapsis y Scalian, está en la página de sobre mí.",
+    ],
   },
   works: {
     label: "Trabajos",
@@ -351,7 +364,7 @@ const es: Dictionary = {
   about: {
     badge: "Sobre mí",
     title: "Dónde estuve y con qué trabajo.",
-    subtitle: "Seis empresas, seis productos propios y bastante código corriendo en producción.",
+    subtitle: "Seis empresas, siete productos propios y bastante código corriendo en producción.",
     tabExperience: "Experiencia",
     tabStack: "Stack",
     tabServices: "Servicios",
@@ -387,11 +400,11 @@ const es: Dictionary = {
   },
   meta: {
     title: "Lucas Riera — Páginas web, sistemas e IA para negocios",
-    description: (years) =>
-      `Hago páginas web, sistemas a medida e implemento IA para automatizar procesos. ${years} años construyendo software para empresas desde Madrid.`,
+    description: () =>
+      "Hago páginas web, sistemas a medida e implemento IA para automatizar procesos. Desde 2020 construyendo reputación profesional nacional e internacional.",
     ogTitle: "Lucas Riera — Páginas web, sistemas e IA para negocios",
-    ogDescription: (years) =>
-      `Páginas web, sistemas para negocios e IA que automatiza procesos. ${years} años de experiencia, para empresas de todo el mundo.`,
+    ogDescription: () =>
+      "Desde 2020 construyendo reputación profesional nacional e internacional. Páginas web, sistemas para negocios e IA que automatiza procesos.",
     keywords: [
       "Lucas Riera",
       "product engineer",
@@ -492,12 +505,12 @@ const en: Dictionary = {
   hero: {
     badge: "Product Engineer with AI · Madrid · Remote",
     location: "Spain",
-    h1: "I build websites and systems",
-    h1Accent: " and add AI to automate what's eating your time.",
+    h1: "I build websites and systems for businesses,",
+    h1Accent: " and I implement AI to automate processes.",
     description: (years) =>
       `${years} years building software. Lately I've been getting into AI systems auditing and security.`,
-    pitch: (years) =>
-      `${years} years building websites, systems and AI for businesses.`,
+    pitch: () =>
+      "Since 2020, building a professional reputation nationally and internationally.",
     showcaseLabel: "Featured work",
     ctaPrimary: "See what I built",
     ctaSecondary: "Write to me",
@@ -515,6 +528,15 @@ const en: Dictionary = {
     statCreated: " products",
     statCountries: "lived in",
     statLived: " countries",
+  },
+  homeIntro: {
+    title: "Websites, systems and AI for businesses",
+    paragraphs: [
+      "I work with companies in Spain, Argentina, the United States and France. Since 2020 I have built custom websites and systems, and I implement artificial intelligence to automate processes someone still does by hand. A typical job is an internal tool, a platform with user accounts, or a site that outgrew a template.",
+      "A website or a system starts at 350 USD. That covers the database, the screens and the business logic. Payments, an admin panel or user accounts raise the scope, and the price is agreed before the work starts. The code stays in a repository you own, and the product goes live.",
+      "Automating a process with AI starts at 50 USD when it is one concrete piece: an assistant over the company's own documents, a flow that sorts incoming messages, or a step someone currently copies from one place to another. Technical consulting, to review architecture or performance before an expensive decision, starts at 30 USD. Remotely I work by the hour, from 30 USD, or full time inside a team.",
+      "A simple site can be ready in weeks. A platform with accounts, a database and payments takes longer. On the first call I say what is included, what is left out, what it costs and when something will actually be running. The products already online are on the projects page. The work history, including United Airlines, YPF, Synapsis and Scalian, is on the about page.",
+    ],
   },
   works: {
     label: "Work",
@@ -624,7 +646,7 @@ const en: Dictionary = {
   about: {
     badge: "About me",
     title: "Where I've been and what I work with.",
-    subtitle: "Six companies, six products of my own and a fair amount of code running in production.",
+    subtitle: "Six companies, seven products of my own and a fair amount of code running in production.",
     tabExperience: "Experience",
     tabStack: "Stack",
     tabServices: "Services",
@@ -660,11 +682,11 @@ const en: Dictionary = {
   },
   meta: {
     title: "Lucas Riera — Websites, business systems and AI",
-    description: (years) =>
-      `I build websites, custom business systems and implement AI to automate processes. ${years} years building software for companies from Madrid.`,
+    description: () =>
+      "I build websites, custom business systems and implement AI to automate processes. Since 2020, building a professional reputation nationally and internationally.",
     ogTitle: "Lucas Riera — Websites, business systems and AI",
-    ogDescription: (years) =>
-      `Websites, business systems and AI that automates processes. ${years} years of experience, for companies worldwide.`,
+    ogDescription: () =>
+      "Since 2020, building a professional reputation nationally and internationally. Websites, business systems and AI that automates processes.",
     keywords: [
       "Lucas Riera",
       "product engineer",
@@ -755,12 +777,12 @@ const fr: Dictionary = {
     ...en.hero,
     badge: "Product Engineer avec IA · Madrid · Remote",
     location: "Espagne",
-    h1: "Je crée des sites et des systèmes",
-    h1Accent: " et j'y ajoute l'IA pour automatiser ce qui vous prend du temps.",
+    h1: "Je crée des sites et des systèmes pour les entreprises,",
+    h1Accent: " et j'implémente l'IA pour automatiser les processus.",
     description: (years) =>
       `${years} ans à construire des logiciels. En ce moment je me plonge dans l'audit et la sécurité des systèmes d'IA.`,
-    pitch: (years) =>
-      `${years} ans à créer des sites, des systèmes et de l'IA pour les entreprises.`,
+    pitch: () =>
+      "Depuis 2020, je construis une réputation professionnelle nationale et internationale.",
     showcaseLabel: "Projets phares",
     ctaPrimary: "Voir ce que j'ai construit",
     ctaSecondary: "Écrivez-moi",
@@ -776,6 +798,15 @@ const fr: Dictionary = {
     statCreated: " produits",
     statCountries: "vécus",
     statLived: " pays",
+  },
+  homeIntro: {
+    title: "Sites, systèmes et IA pour les entreprises",
+    paragraphs: [
+      "Je travaille avec des entreprises en Espagne, en Argentine, aux États-Unis et en France. Depuis 2020 je crée des sites et des systèmes sur mesure, et j'implémente l'intelligence artificielle pour automatiser des processus que quelqu'un fait encore à la main. La mission habituelle est un outil interne, une plateforme avec des comptes, ou un site qu'un template ne suffit plus à porter.",
+      "Un site ou un système commence à 350 USD. Cela comprend la base de données, les écrans et la logique métier. Les paiements, un panneau d'administration ou des comptes utilisateurs élargissent le périmètre, et le prix est fixé avant de commencer. Le code reste dans un dépôt qui vous appartient, et le produit est en ligne.",
+      "Automatiser un processus avec l'IA commence à 50 USD quand il s'agit d'une pièce concrète : un assistant sur la documentation de l'entreprise, un flux qui classe les messages, ou une étape que quelqu'un copie encore d'un endroit à un autre. Le conseil technique, pour revoir l'architecture ou la performance avant une décision coûteuse, commence à 30 USD. En remote je travaille à l'heure, à partir de 30 USD, ou à temps plein dans une équipe.",
+      "Un site simple peut être prêt en quelques semaines. Une plateforme avec des comptes, une base de données et des paiements prend plus de temps. Dès le premier échange je dis ce qui entre, ce qui reste dehors, combien ça coûte et à quelle date quelque chose fonctionne vraiment. Les produits déjà en ligne sont sur la page des projets. Le parcours, avec United Airlines, YPF, Synapsis et Scalian, est sur la page à propos.",
+    ],
   },
   works: {
     ...en.works,
@@ -865,7 +896,7 @@ const fr: Dictionary = {
   about: {
     badge: "À propos",
     title: "Où j'ai été et avec quoi je travaille.",
-    subtitle: "Six entreprises, six produits à moi et pas mal de code qui tourne en production.",
+    subtitle: "Six entreprises, sept produits à moi et pas mal de code qui tourne en production.",
     tabExperience: "Experience",
     tabStack: "Stack",
     tabServices: "Services",
@@ -904,11 +935,11 @@ const fr: Dictionary = {
   meta: {
     ...en.meta,
     title: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
-    description: (years) =>
-      `Je crée des sites web, des systèmes sur mesure et j'implémente l'IA pour automatiser des processus. ${years} ans à construire des logiciels pour des entreprises depuis Madrid.`,
+    description: () =>
+      "Je crée des sites web, des systèmes sur mesure et j'implémente l'IA pour automatiser des processus. Depuis 2020, je construis une réputation professionnelle nationale et internationale.",
     ogTitle: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
-    ogDescription: (years) =>
-      `Sites web, systèmes pour entreprises et IA qui automatise des processus. ${years} ans d'expérience, pour des entreprises du monde entier.`,
+    ogDescription: () =>
+      "Depuis 2020, je construis une réputation professionnelle nationale et internationale. Sites web, systèmes pour entreprises et IA qui automatise des processus.",
     keywords: [
       "Lucas Riera",
       "product engineer",

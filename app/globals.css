@@ -206,9 +206,17 @@
   height: 100vh;
 }
 
+.min-h-screen-dvh {
+  min-height: 100vh;
+}
+
 @supports (height: 100dvh) {
   .h-screen-dvh {
     height: 100dvh;
+  }
+
+  .min-h-screen-dvh {
+    min-height: 100dvh;
   }
 }
 

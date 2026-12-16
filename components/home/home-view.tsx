@@ -88,10 +88,10 @@ export function HomeView({ locale }: { locale: Locale }) {
   ];
 
   return (
-    <div className="relative flex h-screen-dvh flex-col overflow-hidden">
+    <div className="relative">
       <main
         id="main-content"
-        className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 text-center"
+        className="relative z-10 flex min-h-screen-dvh flex-col items-center justify-center px-6 text-center"
       >
         <div className="mb-7">
           <RoleSignature delay={0.15} locale={locale} />
@@ -175,6 +175,32 @@ export function HomeView({ locale }: { locale: Locale }) {
           <SocialLinks />
         </div>
       </main>
+
+      <section
+        id="como-trabajo"
+        className="relative z-10 mx-auto w-full max-w-2xl scroll-mt-24 px-6 pb-32 pt-8"
+      >
+        <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-[-0.02em] text-white sm:text-3xl">
+          {t.homeIntro.title}
+        </h2>
+        <div className="mt-6 space-y-4 text-sm leading-relaxed text-white/60 sm:text-base">
+          {t.homeIntro.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+        <ul className="mt-8 flex flex-col gap-2 text-sm">
+          {priceItems.map(({ entry, label }) => (
+            <li key={entry.id}>
+              <Link
+                href={`/${locale}/services/${entry.slug[locale]}`}
+                className="text-cyan-200/80 underline decoration-cyan-300/30 underline-offset-4 transition hover:text-cyan-100 hover:decoration-cyan-300/70"
+              >
+                {label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
   );
 }

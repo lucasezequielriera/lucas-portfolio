@@ -21,7 +21,7 @@ export async function generateMetadata({
 
   const textLocale = locale === "es" ? "es" : "en";
   return {
-    title: `${project.name} — Lucas Riera | Product Engineer`,
+    title: `${project.name} — Lucas Riera`,
     description: project.description[textLocale],
     openGraph: {
       title: `${project.name} — Lucas Riera`,
@@ -45,6 +45,7 @@ export async function generateMetadata({
         es: `/es/proyectos/${slug}`,
         en: `/en/proyectos/${slug}`,
         fr: `/fr/proyectos/${slug}`,
+        "x-default": `/es/proyectos/${slug}`,
       },
     },
   };

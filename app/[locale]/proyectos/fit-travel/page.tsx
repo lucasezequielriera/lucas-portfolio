@@ -9,7 +9,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = getDictionary(locale as Locale);
   return {
-    title: `${t.fitTravel.title} — Lucas Riera | Product Engineer`,
+    title: `${t.fitTravel.title} — Lucas Riera`,
     description: t.fitTravel.description,
     // Todavía es una página de relleno: indexarla sólo aporta contenido pobre
     // al dominio. Quitar el noindex cuando tenga contenido real.

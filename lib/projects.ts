@@ -32,6 +32,36 @@ export type Project = {
 // Newest first, matching how the gallery and the timeline both read now.
 export const projects: Project[] = [
   {
+    name: "Areta Real Estate",
+    slug: "areta-real-estate",
+    url: "https://aretarealestate.es",
+    year: 2026,
+    appCategory: "WebApplication",
+    description: {
+      es: "Web de asesoría inmobiliaria privada en Madrid y Cantabria. Catálogo de propiedades con filtros, contacto directo y una estética que no parece un portal inmobiliario más.",
+      en: "Private real estate advisory site for Madrid and Cantabria. Property catalog with filters, direct contact, and a look that doesn't read like another listings portal.",
+    },
+    longDescription: {
+      es: "Sitio para una agencia inmobiliaria boutique que trabaja venta privada, acceso off-market, diseño de interiores e inversión en Madrid y Cantabria. Catálogo de propiedades con filtros por ubicación, tipo, precio y dormitorios, en español e inglés.",
+      en: "Site for a boutique real estate agency working private sales, off-market access, interior design and investment in Madrid and Cantabria. Property catalog with filters by location, type, price and bedrooms, in Spanish and English.",
+    },
+    problem: {
+      es: "Los clientes de este tipo de agencia buscan discreción, no un portal inmobiliario genérico lleno de anuncios. Necesitaban un sitio que se sintiera privado y curado, no una plantilla de bienes raíces más.",
+      en: "Clients of this kind of agency want discretion, not a generic listings portal full of ads. They needed a site that felt private and curated, not another real estate template.",
+    },
+    solution: {
+      es: "Catálogo de propiedades con filtros (compra o alquiler, ubicación, tipo, precio, dormitorios), contacto directo por WhatsApp para consultas privadas, y un diseño editorial en vez del típico portal inmobiliario. Todo en español e inglés.",
+      en: "A property catalog with filters (buy or rent, location, type, price, bedrooms), direct WhatsApp contact for private inquiries, and an editorial design instead of the typical real estate portal look. All of it in Spanish and English.",
+    },
+    tags: ["Next.js", "Tailwind CSS"],
+    media: [
+      { type: "image", src: "/projects/areta/screenshot-1.jpg" },
+      { type: "image", src: "/projects/areta/screenshot-2.jpg" },
+    ],
+    color: "emerald",
+    logo: "/areta-a.png",
+  },
+  {
     name: "FitPlan AI",
     slug: "fitplan-ai",
     url: "https://www.fitplan-ai.com",

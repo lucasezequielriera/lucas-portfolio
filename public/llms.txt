@@ -1,7 +1,7 @@
 # Lucas Riera
 
 I build websites, custom business systems and AI automation for companies,
-based in Madrid and working remotely. Six years building software, with six
+based in Madrid and working remotely. Six years building software, with seven
 products of my own currently in production. Available for freelance and
 contract work: web applications, business systems, AI integrations and
 process automation, and technical consulting.
@@ -17,11 +17,13 @@ for the other locales.
 - [Home](https://www.lucasriera.com/en): what I do and the headline figures.
 - [About](https://www.lucasriera.com/en/sobre-mi): career timeline, the stack I
   build with, the services I offer, and references from people I've worked with.
-- [Projects](https://www.lucasriera.com/en/proyectos): six products, each with
+- [Projects](https://www.lucasriera.com/en/proyectos): seven products, each with
   the problem it solves, how I solved it and the technologies used.
 
 ## Case studies
 
+- [Areta Real Estate](https://www.lucasriera.com/en/proyectos/areta-real-estate):
+  private real estate advisory site for Madrid and Cantabria. Next.js, Tailwind CSS.
 - [FitPlan AI](https://www.lucasriera.com/en/proyectos/fitplan-ai): AI-generated
   training and nutrition plans. Next.js, OpenAI, PostgreSQL.
 - [Sandra Lorden](https://www.lucasriera.com/en/proyectos/sandra-lorden):

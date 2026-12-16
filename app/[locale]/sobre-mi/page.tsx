@@ -24,7 +24,12 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: `/${locale}/sobre-mi`,
-      languages: { es: "/es/sobre-mi", en: "/en/sobre-mi", fr: "/fr/sobre-mi" },
+      languages: {
+        es: "/es/sobre-mi",
+        en: "/en/sobre-mi",
+        fr: "/fr/sobre-mi",
+        "x-default": "/es/sobre-mi",
+      },
     },
   };
 }

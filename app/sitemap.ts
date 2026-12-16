@@ -22,9 +22,10 @@ function entry(
     lastModified?: Date;
   }
 ): MetadataRoute.Sitemap {
-  const languages = Object.fromEntries(
-    locales.map((l) => [l, `${BASE}${pathFor(l)}`])
-  );
+  const languages = {
+    ...Object.fromEntries(locales.map((l) => [l, `${BASE}${pathFor(l)}`])),
+    "x-default": `${BASE}${pathFor("es")}`,
+  };
 
   return locales.map((locale) => ({
     url: `${BASE}${pathFor(locale)}`,

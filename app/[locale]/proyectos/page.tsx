@@ -12,10 +12,10 @@ export async function generateMetadata({
   const isFr = locale === "fr";
   return {
     title: isEs
-      ? "Proyectos — Lucas Riera | Product Engineer"
+      ? "Proyectos — Lucas Riera"
       : isFr
-        ? "Projets — Lucas Riera | Product Engineer"
-        : "Projects — Lucas Riera | Product Engineer",
+        ? "Projets — Lucas Riera"
+        : "Projects — Lucas Riera",
     description: isEs
       ? "Seis productos en producción construidos de principio a fin: plataformas SaaS, sistemas web y aplicaciones con IA. Problema, solución y stack técnico de cada uno."
       : isFr
@@ -31,7 +31,12 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: `/${locale}/proyectos`,
-      languages: { es: "/es/proyectos", en: "/en/proyectos", fr: "/fr/proyectos" },
+      languages: {
+        es: "/es/proyectos",
+        en: "/en/proyectos",
+        fr: "/fr/proyectos",
+        "x-default": "/es/proyectos",
+      },
     },
   };
 }

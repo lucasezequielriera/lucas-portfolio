@@ -87,7 +87,7 @@ export const landingEntries: LandingEntry[] = [
       es: [
         {
           q: "¿Cuánto cuesta una aplicación web a medida?",
-          a: "Arranca desde 150 USD. Para algo más grande, con varias piezas como pagos o paneles de administración, el precio sube según el alcance, pero te paso el número concreto antes de empezar, no al final.",
+          a: "Arranca desde 350 USD. Para algo más grande, con varias piezas como pagos o paneles de administración, el precio sube según el alcance, pero te paso el número concreto antes de empezar, no al final.",
         },
         {
           q: "¿Cuánto tarda el desarrollo?",
@@ -105,7 +105,7 @@ export const landingEntries: LandingEntry[] = [
       en: [
         {
           q: "How much does a custom web application cost?",
-          a: "Starts at $150 USD. For something bigger, with payments or an admin panel, the price goes up with scope, but you get a concrete number before we start, not at the end.",
+          a: "Starts at $350 USD. For something bigger, with payments or an admin panel, the price goes up with scope, but you get a concrete number before we start, not at the end.",
         },
         {
           q: "How long does development take?",
@@ -123,7 +123,7 @@ export const landingEntries: LandingEntry[] = [
       fr: [
         {
           q: "Combien coute une application web sur mesure ?",
-          a: "À partir de 150 $ USD. Pour quelque chose de plus grand, avec des paiements ou un panneau d'administration, le prix augmente selon l'ampleur, mais vous avez un chiffre concret avant de commencer, pas à la fin.",
+          a: "À partir de 350 $ USD. Pour quelque chose de plus grand, avec des paiements ou un panneau d'administration, le prix augmente selon l'ampleur, mais vous avez un chiffre concret avant de commencer, pas à la fin.",
         },
         {
           q: "Combien de temps prend le développement ?",
@@ -139,12 +139,12 @@ export const landingEntries: LandingEntry[] = [
         },
       ],
     },
-    priceUSD: 150,
+    priceUSD: 350,
     priceUnit: "project",
     priceLabel: {
-      es: "Desde 150 USD",
-      en: "From $150 USD",
-      fr: "À partir de 150 $ USD",
+      es: "Desde 350 USD",
+      en: "From $350 USD",
+      fr: "À partir de 350 $ USD",
     },
   },
   {

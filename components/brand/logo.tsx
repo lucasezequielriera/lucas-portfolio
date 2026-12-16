@@ -27,7 +27,7 @@ export function Logo({
   return (
     <Image
       src="/brand/logo.svg"
-      alt="Lucas Riera"
+      alt="Lucas Riera logo"
       width={Math.round(height * RATIO)}
       height={height}
       priority={priority}

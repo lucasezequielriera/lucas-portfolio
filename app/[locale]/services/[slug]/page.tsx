@@ -56,6 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         es: `/es/services/${entry.slug.es}`,
         en: `/en/services/${entry.slug.en}`,
         fr: `/fr/services/${entry.slug.fr}`,
+        "x-default": `/es/services/${entry.slug.es}`,
       },
     },
     openGraph: {

@@ -1,5 +1,25 @@
 import type { NextConfig } from "next";
 
+// Vercel Analytics/Speed Insights load their script and post events from
+// same-origin paths (/_vercel/insights/*, /_vercel/speed-insights/*), next/font
+// self-hosts Geist at build time, and every fetch() in the app is same-origin
+// (/api/contact) — so 'self' covers everything without allowlisting any
+// third-party host. 'unsafe-inline' stays for script/style because Next.js'
+// App Router injects inline hydration scripts; adopting a nonce-based policy
+// to drop it is a possible future hardening step, not required for this site.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self' data:",
+  "connect-src 'self'",
+  "frame-ancestors 'self'",
+  "form-action 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+].join("; ");
+
 const securityHeaders = [
   { key: "X-DNS-Prefetch-Control", value: "on" },
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
@@ -7,6 +27,7 @@ const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "Referrer-Policy", value: "origin-when-cross-origin" },
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+  { key: "Content-Security-Policy", value: contentSecurityPolicy },
 ];
 
 const nextConfig: NextConfig = {

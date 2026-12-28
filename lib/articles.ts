@@ -85,7 +85,10 @@ export const articles: Article[] = [
         "Automating well isn't about rushing to add AI to everything you can. It's about carefully picking the few things that genuinely repeat, that you understand, and that are worth it, and leaving everything else alone.",
       ],
     },
-    externalPosts: [],
+    externalPosts: [
+      { platform: "Dev.to", url: "https://dev.to/lucasezequielriera/la-automatizacion-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo-4e3h" },
+      { platform: "Medium", url: "https://medium.com/@lucasezequielriera/la-automatizaci%C3%B3n-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo-73252df2f39b" },
+    ],
   },
 ];
 

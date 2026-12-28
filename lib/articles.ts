@@ -52,7 +52,7 @@ export const articles: Article[] = [
     externalPosts: [
       { platform: "LinkedIn", url: "https://www.linkedin.com/pulse/seguridad-en-ia-lucas-riera-rmwre" },
       { platform: "Dev.to", url: "https://dev.to/lucasezequielriera/la-parte-de-la-ia-que-nadie-revisa-antes-de-conectarla-a-tu-negocio-369n" },
-      { platform: "Medium", url: "https://medium.com/@lucasezequielriera/la-parte-de-la-ia-que-nadie-revisa-antes-de-conectarla-a-tu-negocio-608c69f10e82" },
+      { platform: "Medium", url: "https://medium.com/@lucasezequielriera/la-parte-de-la-ia-que-nadie-revisa-antes-de-conectarla-a-tu-negocio-29aed8aee0e3" },
     ],
   },
   {

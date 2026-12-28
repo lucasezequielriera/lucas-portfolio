@@ -13,6 +13,7 @@ export interface Dictionary {
     stack: string;
     sobreMi: string;
     proyectos: string;
+    blog: string;
     contacto: string;
     openMenu: string;
     closeMenu: string;
@@ -177,6 +178,16 @@ export interface Dictionary {
     description: string;
     backHome: string;
   };
+  blogPage: {
+    count: (n: number) => string;
+    title: string;
+    description: string;
+    backHome: string;
+  };
+  articleView: {
+    backToBlog: string;
+    alsoPublishedOn: string;
+  };
   meta: {
     title: string;
     description: (years: number) => string;
@@ -213,6 +224,7 @@ const es: Dictionary = {
     stack: "Stack",
     sobreMi: "Sobre mí",
     proyectos: "Proyectos",
+    blog: "Blog",
     contacto: "Contacto",
     openMenu: "Abrir menú de navegación",
     closeMenu: "Cerrar menú de navegación",
@@ -398,6 +410,17 @@ const es: Dictionary = {
       "La página que buscas no existe o se ha movido. Vuelve al inicio para seguir navegando.",
     backHome: "Volver al inicio",
   },
+  blogPage: {
+    count: (n) => `${n} artículos`,
+    title: "Lo que escribo.",
+    description:
+      "Notas sobre IA, seguridad y automatización, de alguien que las construye, no que solo opina.",
+    backHome: "← Volver al inicio",
+  },
+  articleView: {
+    backToBlog: "← Todo el blog",
+    alsoPublishedOn: "También publicado en",
+  },
   meta: {
     title: "Lucas Riera — Páginas web, sistemas e IA para negocios",
     description: () =>
@@ -495,6 +518,7 @@ const en: Dictionary = {
     stack: "Stack",
     sobreMi: "About",
     proyectos: "Projects",
+    blog: "Blog",
     contacto: "Contact",
     openMenu: "Open navigation menu",
     closeMenu: "Close navigation menu",
@@ -679,6 +703,17 @@ const en: Dictionary = {
     description:
       "The page you're looking for doesn't exist or has been moved. Go back to the home page.",
     backHome: "Back to home",
+  },
+  blogPage: {
+    count: (n) => `${n} articles`,
+    title: "What I write.",
+    description:
+      "Notes on AI, security and automation, from someone who builds them, not just talks about them.",
+    backHome: "← Back to home",
+  },
+  articleView: {
+    backToBlog: "← All articles",
+    alsoPublishedOn: "Also published on",
   },
   meta: {
     title: "Lucas Riera — Websites, business systems and AI",

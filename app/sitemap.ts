@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { projects } from "@/lib/projects";
 import { landingEntries } from "@/lib/seo-landings";
+import { articles } from "@/lib/articles";
 import { locales } from "@/lib/dictionaries";
 
 const BASE = "https://www.lucasriera.com";
@@ -45,10 +46,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entry((l) => `/${l}`, { priority: byLocale(1, 0.9) }),
     ...entry((l) => `/${l}/sobre-mi`, { priority: byLocale(0.85, 0.8) }),
     ...entry((l) => `/${l}/proyectos`, { priority: byLocale(0.8, 0.75) }),
+    ...entry((l) => `/${l}/blog`, { priority: byLocale(0.75, 0.7) }),
 
     ...projects.flatMap((p) =>
       entry((l) => `/${l}/proyectos/${p.slug}`, {
         priority: byLocale(0.7, 0.65),
+      })
+    ),
+
+    ...articles.flatMap((a) =>
+      entry((l) => `/${l}/blog/${a.slug}`, {
+        priority: byLocale(0.65, 0.6),
       })
     ),
 

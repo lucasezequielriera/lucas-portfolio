@@ -19,6 +19,17 @@ for the other locales.
   build with, the services I offer, and references from people I've worked with.
 - [Projects](https://www.lucasriera.com/en/proyectos): seven products, each with
   the problem it solves, how I solved it and the technologies used.
+- [Blog](https://www.lucasriera.com/en/blog): articles on AI, security and
+  automation, also cross-posted to LinkedIn, Dev.to and Medium.
+
+## Articles
+
+- [The part of AI nobody checks before connecting it to their business](https://www.lucasriera.com/en/blog/la-parte-de-la-ia-que-nadie-revisa):
+  what to check before wiring a third-party AI model into a real system —
+  data handling, read/write permissions, audit trails.
+- [The AI automation that works isn't the one that looks good in a demo](https://www.lucasriera.com/en/blog/la-automatizacion-que-se-ve-bien-en-una-demo):
+  how to tell what's actually worth automating from what just looks good
+  in a pitch.
 
 ## Case studies
 

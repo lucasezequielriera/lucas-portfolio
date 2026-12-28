@@ -17,10 +17,10 @@ export async function generateMetadata({
         ? "Projets — Lucas Riera"
         : "Projects — Lucas Riera",
     description: isEs
-      ? "Seis productos en producción construidos de principio a fin: plataformas SaaS, sistemas web y aplicaciones con IA. Problema, solución y stack técnico de cada uno."
+      ? "Siete productos en producción construidos de principio a fin: plataformas SaaS, sistemas web y aplicaciones con IA. Problema, solución y stack técnico de cada uno."
       : isFr
-        ? "Six produits en production construits de bout en bout : plateformes SaaS, systèmes web et applications IA. Problème, solution et stack technique de chacun."
-        : "Six products in production, built end to end: SaaS platforms, web systems and AI applications. The problem, the solution and the stack behind each one.",
+        ? "Sept produits en production construits de bout en bout : plateformes SaaS, systèmes web et applications IA. Problème, solution et stack technique de chacun."
+        : "Seven products in production, built end to end: SaaS platforms, web systems and AI applications. The problem, the solution and the stack behind each one.",
     openGraph: {
       title: isEs
         ? "Proyectos — Lucas Riera"

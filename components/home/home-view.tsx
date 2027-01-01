@@ -108,7 +108,7 @@ export function HomeView({ locale }: { locale: Locale }) {
           className="animate-hero-rise mt-6 max-w-lg text-sm font-normal text-white/50 sm:text-base"
           style={{ animationDelay: "0.9s" }}
         >
-          {t.hero.pitch(yearsOfExperience)}
+          {t.hero.pitch()}
         </h2>
 
         <div

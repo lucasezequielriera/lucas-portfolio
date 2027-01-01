@@ -15,14 +15,13 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const yearsExp = new Date().getFullYear() - 2020;
   const t = getDictionary(locale as Locale);
   const isEs = locale === "es";
   const isFr = locale === "fr";
 
   return {
     title: t.meta.title,
-    description: t.meta.description(yearsExp),
+    description: t.meta.description(),
     keywords: t.meta.keywords,
     authors: [{ name: "Lucas Riera" }],
     creator: "Lucas Riera",
@@ -42,7 +41,7 @@ export async function generateMetadata({
       locale: isEs ? "es_ES" : isFr ? "fr_FR" : "en_US",
       url: `https://www.lucasriera.com/${locale}`,
       title: t.meta.ogTitle,
-      description: t.meta.ogDescription(yearsExp),
+      description: t.meta.ogDescription(),
       siteName: "Lucas Riera",
       images: [
         {
@@ -56,7 +55,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: t.meta.ogTitle,
-      description: t.meta.ogDescription(yearsExp),
+      description: t.meta.ogDescription(),
       images: ["/og-image.png"],
     },
     robots: {
@@ -91,7 +90,6 @@ export default async function LocaleLayout({
   // real locale is a 404.
   if (!locales.includes(locale as Locale)) notFound();
 
-  const yearsExp = new Date().getFullYear() - 2020;
   const t = getDictionary(locale as Locale);
   const isEs = locale === "es";
 
@@ -124,7 +122,7 @@ export default async function LocaleLayout({
               name: "Synapsis",
               url: "https://www.synapsis.team",
             },
-            description: t.meta.ogDescription(yearsExp),
+            description: t.meta.ogDescription(),
             knowsAbout: [
               "Programación",
               "Desarrollo Web",
@@ -219,7 +217,7 @@ export default async function LocaleLayout({
               ? "Lucas Riera — Desarrollo Web"
               : "Lucas Riera — Web Development",
             url: "https://www.lucasriera.com",
-            description: t.meta.ogDescription(yearsExp),
+            description: t.meta.ogDescription(),
             priceRange: "$",
             address: {
               "@type": "PostalAddress",

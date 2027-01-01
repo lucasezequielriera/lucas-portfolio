@@ -44,9 +44,9 @@ describe("getDictionary", () => {
     expect(defaultLocale).toBe("es");
   });
 
-  it("description functions return strings with years", () => {
+  it("hero description function returns a string with years", () => {
     const dict = getDictionary("es");
-    const desc = dict.meta.description(5);
+    const desc = dict.hero.description(5);
     expect(desc).toContain("5");
     expect(typeof desc).toBe("string");
   });

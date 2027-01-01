@@ -27,7 +27,7 @@ export interface Dictionary {
     h1: string;
     h1Accent: string;
     description: (years: number) => string;
-    pitch: (years: number) => string;
+    pitch: () => string;
     showcaseLabel: string;
     ctaPrimary: string;
     ctaSecondary: string;
@@ -198,9 +198,9 @@ export interface Dictionary {
   };
   meta: {
     title: string;
-    description: (years: number) => string;
+    description: () => string;
     ogTitle: string;
-    ogDescription: (years: number) => string;
+    ogDescription: () => string;
     keywords: string[];
   };
   cookieBanner: {

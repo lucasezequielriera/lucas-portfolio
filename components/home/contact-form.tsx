@@ -56,8 +56,17 @@ export function ContactForm({ t }: { t: Dictionary }) {
     setTouched((prev) => ({ ...prev, [field]: true }));
   }, []);
 
+  const errorByCode: Record<string, string> = {
+    NAME_TOO_SHORT: t.contact.errorMinName,
+    NAME_TOO_LONG: t.contact.errorMaxName,
+    INVALID_EMAIL: t.contact.errorEmail,
+    MESSAGE_TOO_SHORT: t.contact.errorMinMessage,
+    MESSAGE_TOO_LONG: t.contact.errorMaxMessage,
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (status === "sending") return;
     setTouched({ name: true, email: true, message: true });
     setServerError("");
 
@@ -94,7 +103,7 @@ export function ContactForm({ t }: { t: Dictionary }) {
       });
       const data = await res.json();
       if (!res.ok) {
-        setServerError(data.error || t.contact.error);
+        setServerError(errorByCode[data.code] || t.contact.error);
         setStatus("error");
         return;
       }

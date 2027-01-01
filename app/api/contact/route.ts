@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
     if (!rateLimit(ip).ok) {
       log("warn", "Rate limit exceeded", { ip });
       return NextResponse.json(
-        { error: "Too many requests. Please try again later." },
+        { error: "Too many requests. Please try again later.", code: "RATE_LIMITED" },
         { status: 429 }
       );
     }
@@ -53,7 +53,7 @@ export async function POST(request: NextRequest) {
     const validation = validateContactForm({ name, email, message });
     if (!validation.valid) {
       return NextResponse.json(
-        { error: validation.error },
+        { error: validation.error, code: validation.code },
         { status: validation.status }
       );
     }
@@ -69,7 +69,7 @@ export async function POST(request: NextRequest) {
       subject: `Nuevo mensaje de ${name} — lucasriera.com`,
       html: `
         <div style="font-family:sans-serif;max-width:600px;margin:0 auto">
-          <h2 style="color:#10b981">Nuevo mensaje desde tu portfolio</h2>
+          <h2 style="color:#67e8f9">Nuevo mensaje desde tu portfolio</h2>
           <p><strong>Nombre:</strong> ${safeName}</p>
           <p><strong>Email:</strong> ${safeEmail}</p>
           <hr style="border:none;border-top:1px solid #333;margin:16px 0"/>
@@ -80,7 +80,10 @@ export async function POST(request: NextRequest) {
 
     if (resendError) {
       log("error", "Resend error", { error: resendError.message, ip });
-      return NextResponse.json({ error: resendError.message }, { status: 422 });
+      return NextResponse.json(
+        { error: resendError.message, code: "SEND_FAILED" },
+        { status: 422 }
+      );
     }
 
     log("info", "Contact message sent", { id: data?.id, ip });
@@ -91,7 +94,7 @@ export async function POST(request: NextRequest) {
       ip,
     });
     return NextResponse.json(
-      { error: "Failed to send message" },
+      { error: "Failed to send message", code: "INTERNAL_ERROR" },
       { status: 500 }
     );
   }

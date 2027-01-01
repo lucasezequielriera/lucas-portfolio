@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { type Locale } from "@/lib/dictionaries";
+import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { BlogView } from "@/components/blog/blog-view";
 
 export async function generateMetadata({
@@ -8,17 +8,14 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const isEs = locale === "es";
-  const isFr = locale === "fr";
+  const t = getDictionary(locale as Locale);
+  const title = `${t.blogPage.title} — Lucas Riera`;
   return {
-    title: isEs ? "Blog — Lucas Riera" : isFr ? "Blog — Lucas Riera" : "Blog — Lucas Riera",
-    description: isEs
-      ? "Notas sobre IA, seguridad y automatización, escritas por alguien que las construye."
-      : isFr
-        ? "Notes sur l'IA, la sécurité et l'automatisation, écrites par quelqu'un qui les construit."
-        : "Notes on AI, security and automation, written by someone who builds them.",
+    title,
+    description: t.blogPage.description,
     openGraph: {
-      title: "Blog — Lucas Riera",
+      title,
+      description: t.blogPage.description,
       url: `https://www.lucasriera.com/${locale}/blog`,
     },
     alternates: {

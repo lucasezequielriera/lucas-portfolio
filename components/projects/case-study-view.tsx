@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, ExternalLink, GraduationCap, MessageCircle, Palette } from "lucide-react";
 import { Segmented } from "@/components/ui/segmented";
 import { OpenContactButton } from "@/components/contact/open-contact-button";
-import { colorConfig } from "@/lib/colors";
+import { colorMap } from "@/lib/colors";
 import { logoInsetClass } from "@/lib/logo-inset";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import type { Project } from "@/lib/projects";
@@ -17,7 +17,7 @@ type TabKey = "resumen" | "capturas";
 export function CaseStudyView({ locale, project }: { locale: Locale; project: Project }) {
   const t = getDictionary(locale);
   const textLocale = locale === "es" ? "es" : "en";
-  const colors = colorConfig[project.color];
+  const colors = colorMap[project.color];
   const hasMedia = project.media.length > 0;
   const [tab, setTab] = useState<TabKey>("resumen");
 

@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, ExternalLink, GraduationCap, Palette } from "lucide-react";
 import { projects, type Project } from "@/lib/projects";
-import { colorConfig, colorMap } from "@/lib/colors";
+import { colorMap } from "@/lib/colors";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { logoInsetClass } from "@/lib/logo-inset";
 
@@ -28,7 +28,7 @@ function ProjectDetail({
 }) {
   const t = getDictionary(locale);
   const textLocale = locale === "es" ? "es" : "en";
-  const colors = colorConfig[project.color];
+  const colors = colorMap[project.color];
   const firstImage = project.media.find((m) => m.type === "image");
   const Icon = project.icon ? ICONS[project.icon] : null;
 
@@ -164,7 +164,7 @@ export function ProjectsGallery({ locale }: { locale: Locale }) {
                 </div>
               ) : Icon ? (
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-black/40">
-                  <Icon className={`h-4 w-4 ${colorConfig[p.color].heading}`} />
+                  <Icon className={`h-4 w-4 ${colorMap[p.color].heading}`} />
                 </div>
               ) : null}
               <div className="min-w-0">

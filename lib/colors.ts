@@ -21,12 +21,4 @@ export const colorMap = {
   amber: NEUTRAL, rose: NEUTRAL, kolibri: NEUTRAL,
 } as const;
 
-export const iconColors = {
-  emerald: NEUTRAL.icon, sky: NEUTRAL.icon, violet: NEUTRAL.icon,
-  amber: NEUTRAL.icon, rose: NEUTRAL.icon, kolibri: NEUTRAL.icon,
-} as const;
-
-export const colorStyles = colorMap;
-export const colorConfig = colorMap;
-
 export type ProjectColor = keyof typeof colorMap;

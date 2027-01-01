@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { colorMap, iconColors, colorStyles, colorConfig } from "@/lib/colors";
+import { colorMap } from "@/lib/colors";
 
 describe("color utilities", () => {
   const expectedColors = ["emerald", "sky", "violet", "amber", "rose"];
@@ -11,25 +11,19 @@ describe("color utilities", () => {
     }
   });
 
-  it("iconColors has all expected colors", () => {
+  it("colorMap entries expose icon and tag styles", () => {
     for (const c of expectedColors) {
-      expect(iconColors).toHaveProperty(c);
-    }
-  });
-
-  it("colorStyles has all expected colors with tag and icon", () => {
-    for (const c of expectedColors) {
-      const style = colorStyles[c as keyof typeof colorStyles];
+      const style = colorMap[c as keyof typeof colorMap];
       expect(style.tag).toBeTruthy();
       expect(style.icon).toBeTruthy();
     }
   });
 
-  it("colorConfig has all expected colors with ctaBg", () => {
+  it("colorMap entries expose ctaBg and badge styles", () => {
     for (const c of expectedColors) {
-      const config = colorConfig[c as keyof typeof colorConfig];
-      expect(config.ctaBg).toBeTruthy();
-      expect(config.badge).toBeTruthy();
+      const style = colorMap[c as keyof typeof colorMap];
+      expect(style.ctaBg).toBeTruthy();
+      expect(style.badge).toBeTruthy();
     }
   });
 });

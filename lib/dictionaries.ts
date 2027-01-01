@@ -178,6 +178,14 @@ export interface Dictionary {
     description: string;
     backHome: string;
   };
+  errorBoundary: {
+    label: string;
+    title: string;
+    description: string;
+    projectsDescription: string;
+    tryAgain: string;
+    goHome: string;
+  };
   blogPage: {
     count: (n: number) => string;
     title: string;
@@ -409,6 +417,14 @@ const es: Dictionary = {
     description:
       "La página que buscas no existe o se ha movido. Vuelve al inicio para seguir navegando.",
     backHome: "Volver al inicio",
+  },
+  errorBoundary: {
+    label: "Error",
+    title: "Algo salió mal",
+    description: "Ocurrió un error inesperado. Intentá de nuevo.",
+    projectsDescription: "No pudimos cargar este proyecto. Intentá de nuevo.",
+    tryAgain: "Intentar de nuevo",
+    goHome: "Ir al inicio",
   },
   blogPage: {
     count: (n) => `${n} artículos`,
@@ -704,6 +720,14 @@ const en: Dictionary = {
       "The page you're looking for doesn't exist or has been moved. Go back to the home page.",
     backHome: "Back to home",
   },
+  errorBoundary: {
+    label: "Error",
+    title: "Something went wrong",
+    description: "An unexpected error occurred. Please try again.",
+    projectsDescription: "We couldn't load this project. Please try again.",
+    tryAgain: "Try again",
+    goHome: "Go home",
+  },
   blogPage: {
     count: (n) => `${n} articles`,
     title: "What I write.",
@@ -966,6 +990,14 @@ const fr: Dictionary = {
     description:
       "La page que vous cherchez n'existe pas ou a ete deplacee. Revenez a l'accueil.",
     backHome: "Retour a l'accueil",
+  },
+  errorBoundary: {
+    label: "Erreur",
+    title: "Une erreur est survenue",
+    description: "Une erreur inattendue s'est produite. Veuillez réessayer.",
+    projectsDescription: "Impossible de charger ce projet. Veuillez réessayer.",
+    tryAgain: "Réessayer",
+    goHome: "Retour à l'accueil",
   },
   meta: {
     ...en.meta,

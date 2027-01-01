@@ -2,6 +2,14 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { getDictionary, type Locale } from "@/lib/dictionaries";
+
+function localeFromPathname(pathname: string): Locale {
+  if (pathname.startsWith("/en")) return "en";
+  if (pathname.startsWith("/fr")) return "fr";
+  return "es";
+}
 
 export default function ProjectsError({
   error,
@@ -10,6 +18,10 @@ export default function ProjectsError({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const pathname = usePathname();
+  const locale = localeFromPathname(pathname);
+  const t = getDictionary(locale);
+
   useEffect(() => {
     console.error("Projects error:", error);
   }, [error]);
@@ -17,26 +29,26 @@ export default function ProjectsError({
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-black px-6 text-white">
       <p className="text-sm font-medium uppercase tracking-[0.25em] text-red-400">
-        Error
+        {t.errorBoundary.label}
       </p>
       <h1 className="mt-3 text-3xl font-semibold md:text-4xl">
-        Something went wrong
+        {t.errorBoundary.title}
       </h1>
       <p className="mt-3 max-w-md text-center text-sm text-white/50">
-        We couldn&apos;t load this project. Please try again.
+        {t.errorBoundary.projectsDescription}
       </p>
       <div className="mt-8 flex gap-4">
         <button
           onClick={reset}
           className="inline-flex items-center justify-center rounded-lg border border-cyan-400/40 bg-cyan-400/10 px-5 py-2.5 text-sm font-medium text-cyan-200 transition hover:bg-cyan-400/20"
         >
-          Try again
+          {t.errorBoundary.tryAgain}
         </button>
         <Link
-          href="/"
+          href={`/${locale}`}
           className="inline-flex items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] px-5 py-2.5 text-sm font-medium text-white/60 transition hover:border-white/30 hover:text-white"
         >
-          Go home
+          {t.errorBoundary.goHome}
         </Link>
       </div>
     </main>

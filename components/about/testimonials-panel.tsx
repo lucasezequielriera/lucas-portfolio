@@ -28,7 +28,7 @@ export function TestimonialsPanel({ locale }: { locale: Locale }) {
             troubleshooting complex issues and effectively conveying clear timelines to business
             partners.&rdquo;
           </blockquote>
-          <p className="text-[0.68rem] text-white/35">{t.testimonials.maryContext}</p>
+          <p className="text-[0.68rem] text-white/50">{t.testimonials.maryContext}</p>
         </div>
         <div className="flex items-center gap-3 border-t border-white/10 pt-3">
           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-white/70">
@@ -36,7 +36,7 @@ export function TestimonialsPanel({ locale }: { locale: Locale }) {
           </div>
           <div>
             <p className="text-xs font-medium text-white">Mary Sanchez</p>
-            <p className="text-[0.65rem] text-white/35">{t.testimonials.maryRole}</p>
+            <p className="text-[0.65rem] text-white/50">{t.testimonials.maryRole}</p>
           </div>
         </div>
       </div>
@@ -55,7 +55,7 @@ export function TestimonialsPanel({ locale }: { locale: Locale }) {
           </div>
           <div>
             <p className="text-xs font-medium text-white">Nicolas Soroka</p>
-            <p className="text-[0.65rem] text-white/35">{t.testimonials.nicolasRole}</p>
+            <p className="text-[0.65rem] text-white/50">{t.testimonials.nicolasRole}</p>
           </div>
         </div>
       </div>

@@ -34,7 +34,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
         <div className="shrink-0">
           <Link
             href={`/${locale}/proyectos`}
-            className="inline-flex items-center gap-1.5 text-xs text-white/35 transition hover:text-white/70"
+            className="inline-flex items-center gap-1.5 text-xs text-white/50 transition hover:text-white/70"
           >
             {t.caseStudy.backToProjects}
           </Link>
@@ -61,7 +61,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
               <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-[-0.02em]">
                 {project.name}
               </h1>
-              <p className="text-xs text-white/35">
+              <p className="text-xs text-white/50">
                 {t.caseStudy.builtIn} {project.year} · {t.caseStudy.createdBy}
               </p>
             </div>
@@ -184,7 +184,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
         <div className="shrink-0 text-right">
           <Link
             href={`/${locale}/proyectos`}
-            className="inline-flex items-center gap-1 text-xs text-white/35 transition hover:text-white/70"
+            className="inline-flex items-center gap-1 text-xs text-white/50 transition hover:text-white/70"
           >
             {t.caseStudy.backToProjects}
             <ArrowUpRight className="h-3 w-3" />

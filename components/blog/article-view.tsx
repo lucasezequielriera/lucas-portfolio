@@ -18,14 +18,14 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
         <div>
           <Link
             href={`/${locale}/blog`}
-            className="inline-flex items-center gap-1.5 text-xs text-white/35 transition hover:text-white/70"
+            className="inline-flex items-center gap-1.5 text-xs text-white/50 transition hover:text-white/70"
           >
             {t.articleView.backToBlog}
           </Link>
         </div>
 
         <div className="space-y-2">
-          <div className="flex flex-wrap items-center gap-2 font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/35">
+          <div className="flex flex-wrap items-center gap-2 font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/50">
             <time dateTime={article.date}>
               {new Date(article.date).toLocaleDateString(locale === "es" ? "es-ES" : locale === "fr" ? "fr-FR" : "en-US", {
                 year: "numeric",
@@ -55,7 +55,7 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
 
           {article.externalPosts.length > 0 && (
             <div className="mt-8 max-w-[68ch] border-t border-white/10 pt-5">
-              <p className="font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/35">
+              <p className="font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/50">
                 {t.articleView.alsoPublishedOn}
               </p>
               <div className="mt-2.5 flex flex-wrap gap-2">

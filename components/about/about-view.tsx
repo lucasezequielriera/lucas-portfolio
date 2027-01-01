@@ -39,7 +39,7 @@ export function AboutView({ locale }: { locale: Locale }) {
               <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-[-0.02em] sm:text-4xl">
                 {t.about.title}
               </h1>
-              <p className="mt-1.5 max-w-xl text-sm text-white/45">{t.about.subtitle}</p>
+              <p className="mt-1.5 max-w-xl text-sm text-white/50">{t.about.subtitle}</p>
             </div>
             <Segmented
               items={items}

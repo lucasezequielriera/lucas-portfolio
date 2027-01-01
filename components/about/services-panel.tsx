@@ -37,7 +37,7 @@ export function ServicesPanel({ locale }: { locale: Locale }) {
                   <Icon className={`h-5 w-5 ${c.icon}`} />
                 </div>
                 <h3 className="mt-3 text-sm font-semibold text-white">{card.title}</h3>
-                <p className="mt-1.5 text-xs text-white/45">{card.desc}</p>
+                <p className="mt-1.5 text-xs text-white/50">{card.desc}</p>
               </div>
             </Link>
           );

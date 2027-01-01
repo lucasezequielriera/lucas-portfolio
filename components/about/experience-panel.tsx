@@ -58,7 +58,7 @@ export function ExperiencePanel({ locale }: { locale: Locale }) {
               )}
               <div className="min-w-0 flex-1">
                 <p className="truncate text-sm font-semibold text-white">{entry.name}</p>
-                <p className="text-[0.7rem] text-white/35">{entry.period}</p>
+                <p className="text-[0.7rem] text-white/50">{entry.period}</p>
               </div>
               <span className={`shrink-0 text-xs font-medium ${entry.text}`}>{entry.duration}</span>
             </div>
@@ -67,7 +67,7 @@ export function ExperiencePanel({ locale }: { locale: Locale }) {
             <div className="hidden items-center gap-4 sm:flex">
               <div className="w-32 shrink-0 text-right">
                 <p className="text-sm font-semibold text-white">{entry.name}</p>
-                <p className="text-[0.7rem] text-white/35">{entry.period}</p>
+                <p className="text-[0.7rem] text-white/50">{entry.period}</p>
               </div>
               <div className="relative h-9 flex-1 rounded-lg bg-white/[0.03]">
                 <motion.div

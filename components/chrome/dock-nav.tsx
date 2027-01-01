@@ -71,7 +71,7 @@ export function DockNav({ locale }: { locale: Locale }) {
             className={`rounded-full px-2 py-1 text-[0.65rem] font-medium tracking-wide transition ${
               currentLocaleLabel === loc.toUpperCase()
                 ? "bg-white/10 text-white"
-                : "text-white/40 hover:text-white/80"
+                : "text-white/50 hover:text-white/80"
             }`}
           >
             {loc.toUpperCase()}

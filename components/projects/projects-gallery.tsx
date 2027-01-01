@@ -63,7 +63,7 @@ function ProjectDetail({
             ) : null}
             <div>
               <h2 className="text-lg font-semibold text-white sm:text-xl">{project.name}</h2>
-              <p className="text-xs text-white/35">
+              <p className="text-xs text-white/50">
                 {t.caseStudy.builtIn} {project.year}
               </p>
             </div>
@@ -171,7 +171,7 @@ export function ProjectsGallery({ locale }: { locale: Locale }) {
                 <p className={`whitespace-nowrap text-sm font-medium sm:truncate ${active ? "text-white" : "text-white/60"}`}>
                   {p.name}
                 </p>
-                <p className="hidden text-xs text-white/35 sm:block">{p.year}</p>
+                <p className="hidden text-xs text-white/50 sm:block">{p.year}</p>
               </div>
             </button>
           );

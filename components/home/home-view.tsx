@@ -152,7 +152,7 @@ export function HomeView({ locale }: { locale: Locale }) {
         </div>
 
         <div
-          className="animate-hero-rise mt-5 grid w-full max-w-sm grid-cols-3 items-start gap-2 font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.12em] text-white/35 sm:mt-7 sm:flex sm:w-auto sm:max-w-none sm:items-center sm:gap-6 sm:text-xs sm:tracking-[0.15em]"
+          className="animate-hero-rise mt-5 grid w-full max-w-sm grid-cols-3 items-start gap-2 font-[family-name:var(--font-geist-mono)] text-[0.58rem] uppercase tracking-[0.12em] text-white/50 sm:mt-7 sm:flex sm:w-auto sm:max-w-none sm:items-center sm:gap-6 sm:text-xs sm:tracking-[0.15em]"
           style={{ animationDelay: "1.35s" }}
         >
           <span className="text-balance">

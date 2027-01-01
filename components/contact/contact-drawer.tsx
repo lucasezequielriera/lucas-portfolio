@@ -92,13 +92,13 @@ export function ContactDrawer() {
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="font-[family-name:var(--font-display)] text-xl font-bold tracking-[-0.02em] text-white">{t.contact.title}</h2>
-                <p className="mt-1 text-sm text-white/45">{t.contact.description}</p>
+                <p className="mt-1 text-sm text-white/50">{t.contact.description}</p>
               </div>
               <button
                 ref={closeButtonRef}
                 onClick={close}
                 aria-label={locale === "es" ? "Cerrar" : locale === "fr" ? "Fermer" : "Close"}
-                className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] p-2 text-white/45 transition hover:text-white"
+                className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] p-2 text-white/50 transition hover:text-white"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -116,7 +116,7 @@ export function ContactDrawer() {
                 </div>
                 <div>
                   <p className="font-medium text-white">WhatsApp</p>
-                  <p className="text-xs text-white/40">{t.contact.whatsappSub}</p>
+                  <p className="text-xs text-white/50">{t.contact.whatsappSub}</p>
                 </div>
               </a>
               <a
@@ -130,7 +130,7 @@ export function ContactDrawer() {
                 </div>
                 <div>
                   <p className="font-medium text-white">{t.contact.scheduleCall}</p>
-                  <p className="text-xs text-white/40">{t.contact.minutes}</p>
+                  <p className="text-xs text-white/50">{t.contact.minutes}</p>
                 </div>
               </a>
               <a
@@ -144,7 +144,7 @@ export function ContactDrawer() {
                 </div>
                 <div>
                   <p className="font-medium text-white">Instagram</p>
-                  <p className="text-xs text-white/40">@lucasezequielriera</p>
+                  <p className="text-xs text-white/50">@lucasezequielriera</p>
                 </div>
               </a>
             </div>

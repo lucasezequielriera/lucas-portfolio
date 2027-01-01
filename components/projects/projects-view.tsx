@@ -21,7 +21,7 @@ export function ProjectsView({ locale }: { locale: Locale }) {
           <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-[-0.02em] sm:text-4xl">
             {t.proyectosPage.title}
           </h1>
-          <p className="max-w-2xl text-sm text-white/45">{t.proyectosPage.description}</p>
+          <p className="max-w-2xl text-sm text-white/50">{t.proyectosPage.description}</p>
         </div>
 
         <ProjectsGallery locale={locale} />

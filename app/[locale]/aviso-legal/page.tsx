@@ -33,7 +33,7 @@ export default async function LegalNoticePage({
       <div className="mx-auto max-w-3xl px-6 pb-32 pt-16 md:pt-24">
         <Link
           href={`/${locale}`}
-          className="text-sm text-white/40 transition hover:text-white/65"
+          className="text-sm text-white/50 transition hover:text-white/65"
         >
           {t.legal.backHome}
         </Link>
@@ -41,7 +41,7 @@ export default async function LegalNoticePage({
         <h1 className="mt-8 text-3xl font-semibold md:text-4xl">
           {t.legal.legalTitle}
         </h1>
-        <p className="mt-2 text-sm text-white/40">
+        <p className="mt-2 text-sm text-white/50">
           {t.legal.lastUpdated}: {lastUpdated}
         </p>
 

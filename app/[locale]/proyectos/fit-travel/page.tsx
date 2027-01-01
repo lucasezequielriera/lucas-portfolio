@@ -36,7 +36,7 @@ export default async function FitTravelPage({
         <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-[-0.02em] sm:text-4xl">
           {t.fitTravel.title}
         </h1>
-        <p className="max-w-2xl text-sm text-white/45">{t.fitTravel.description}</p>
+        <p className="max-w-2xl text-sm text-white/50">{t.fitTravel.description}</p>
       </main>
     </div>
   );

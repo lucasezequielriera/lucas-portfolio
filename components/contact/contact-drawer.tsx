@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { MessageCircle, Calendar, Instagram, X } from "lucide-react";
@@ -13,20 +13,55 @@ function localeFromPath(pathname: string | null): Locale {
   return (locales as readonly string[]).includes(seg ?? "") ? (seg as Locale) : "es";
 }
 
+const FOCUSABLE_SELECTOR =
+  'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
 export function ContactDrawer() {
   const { isOpen, close } = useContactDrawer();
   const pathname = usePathname();
   const locale = localeFromPath(pathname);
   const t = getDictionary(locale);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const previouslyFocused = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     if (!isOpen) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+
+    previouslyFocused.current = document.activeElement as HTMLElement | null;
+    closeButtonRef.current?.focus();
+
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        close();
+        return;
+      }
+      if (e.key !== "Tab" || !panelRef.current) return;
+
+      const focusable = Array.from(
+        panelRef.current.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR)
+      );
+      if (focusable.length === 0) return;
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement;
+
+      if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+
     document.addEventListener("keydown", onKey);
     document.body.style.overflow = "hidden";
     return () => {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = "";
+      previouslyFocused.current?.focus();
     };
   }, [isOpen, close]);
 
@@ -44,6 +79,7 @@ export function ContactDrawer() {
             aria-hidden="true"
           />
           <motion.div
+            ref={panelRef}
             role="dialog"
             aria-modal="true"
             aria-label={t.contact.title}
@@ -59,6 +95,7 @@ export function ContactDrawer() {
                 <p className="mt-1 text-sm text-white/45">{t.contact.description}</p>
               </div>
               <button
+                ref={closeButtonRef}
                 onClick={close}
                 aria-label={locale === "es" ? "Cerrar" : locale === "fr" ? "Fermer" : "Close"}
                 className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] p-2 text-white/45 transition hover:text-white"

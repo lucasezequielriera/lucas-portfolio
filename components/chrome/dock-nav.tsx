@@ -6,8 +6,29 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { Home, Fingerprint, LayoutGrid, Newspaper, MessageCircle } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
+import { getLandingBySlug } from "@/lib/seo-landings";
 import { useContactDrawer } from "@/components/contact/contact-drawer-context";
 import { Logo } from "@/components/brand/logo";
+
+/**
+ * Swapping locale used to always drop you on that locale's home page,
+ * losing whatever you were reading. Every route keeps the same slug across
+ * locales except /services/[slug] (its slugs are translated per locale), so
+ * that's the one case that needs a lookup instead of a straight re-prefix.
+ */
+function localizedPath(pathname: string, currentLocale: Locale, targetLocale: Locale): string {
+  const segments = pathname.split("/").filter(Boolean);
+  const rest = segments.slice(1); // drop the current locale segment
+
+  if (rest[0] === "services" && rest[1]) {
+    const entry = getLandingBySlug(currentLocale, rest[1]);
+    if (entry) {
+      return `/${targetLocale}/services/${entry.slug[targetLocale]}`;
+    }
+  }
+
+  return rest.length > 0 ? `/${targetLocale}/${rest.join("/")}` : `/${targetLocale}`;
+}
 
 export function DockNav({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -43,7 +64,7 @@ export function DockNav({ locale }: { locale: Locale }) {
         {(["es", "en", "fr"] as const).map((loc) => (
           <Link
             key={loc}
-            href={`/${loc}`}
+            href={localizedPath(pathname, locale, loc)}
             onClick={() => {
               document.cookie = `locale=${loc};path=/;max-age=31536000`;
             }}

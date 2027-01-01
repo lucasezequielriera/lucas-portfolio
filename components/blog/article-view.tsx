@@ -10,12 +10,12 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
   const textLocale: ArticleTextLocale = locale === "es" ? "es" : "en";
 
   return (
-    <div className="relative flex h-screen-dvh flex-col overflow-hidden text-white">
+    <div className="relative min-h-screen-dvh text-white">
       <main
         id="main-content"
-        className="relative z-10 mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col gap-3 px-4 pb-24 pt-20 sm:px-6 sm:pt-24"
+        className="relative z-10 mx-auto flex w-full max-w-3xl flex-col gap-3 px-4 pb-24 pt-20 sm:px-6 sm:pt-24"
       >
-        <div className="shrink-0">
+        <div>
           <Link
             href={`/${locale}/blog`}
             className="inline-flex items-center gap-1.5 text-xs text-white/35 transition hover:text-white/70"
@@ -24,7 +24,7 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
           </Link>
         </div>
 
-        <div className="shrink-0 space-y-2">
+        <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2 font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/35">
             <time dateTime={article.date}>
               {new Date(article.date).toLocaleDateString(locale === "es" ? "es-ES" : locale === "fr" ? "fr-FR" : "en-US", {
@@ -44,17 +44,17 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
           </h1>
         </div>
 
-        <div className="min-h-0 flex-1 overflow-y-auto rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl sm:p-7">
-          <div className="space-y-4">
+        <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl sm:p-7">
+          <div className="max-w-[68ch] space-y-5">
             {article.body[textLocale].map((paragraph, idx) => (
-              <p key={idx} className="text-[0.95rem] leading-relaxed text-white/70">
+              <p key={idx} className="text-base leading-relaxed text-white/70 sm:text-[1.05rem]">
                 {paragraph}
               </p>
             ))}
           </div>
 
           {article.externalPosts.length > 0 && (
-            <div className="mt-8 border-t border-white/10 pt-5">
+            <div className="mt-8 max-w-[68ch] border-t border-white/10 pt-5">
               <p className="font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-white/35">
                 {t.articleView.alsoPublishedOn}
               </p>

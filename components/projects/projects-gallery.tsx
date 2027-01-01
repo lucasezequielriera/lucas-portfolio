@@ -178,8 +178,8 @@ export function ProjectsGallery({ locale }: { locale: Locale }) {
         })}
       </div>
 
-      {/* All six panels are rendered and the inactive ones hidden with CSS.
-          Mounting only the selected project meant five of the six case
+      {/* All panels are rendered and the inactive ones hidden with CSS.
+          Mounting only the selected project meant the other case
           summaries never reached the HTML. */}
       <div className="relative min-h-0 overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-xl">
         {projects.map((p, i) => (

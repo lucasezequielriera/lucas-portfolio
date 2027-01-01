@@ -4,8 +4,8 @@ import { headers } from "next/headers";
 
 export default async function NotFound() {
   const headersList = await headers();
-  const pathname = headersList.get("x-next-url") ?? "";
-  const locale: Locale = pathname.startsWith("/en") ? "en" : "es";
+  const headerLocale = headersList.get("x-locale");
+  const locale: Locale = headerLocale === "en" || headerLocale === "fr" ? headerLocale : "es";
   const t = getDictionary(locale);
 
   return (

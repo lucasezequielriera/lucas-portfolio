@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
+import { getLandingById } from "@/lib/seo-landings";
 import type { Article, ArticleTextLocale } from "@/lib/articles";
 
 export function ArticleView({ locale, article }: { locale: Locale; article: Article }) {
   const t = getDictionary(locale);
   const textLocale: ArticleTextLocale = locale === "es" ? "es" : "en";
+  const relatedService = getLandingById(article.relatedService);
+  const relatedServiceTitle = relatedService.title[locale].replace(" | Lucas Riera", "");
 
   return (
     <div className="relative min-h-screen-dvh text-white">
@@ -74,6 +77,24 @@ export function ArticleView({ locale, article }: { locale: Locale; article: Arti
               </div>
             </div>
           )}
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-cyan-300/30 bg-cyan-300/[0.06] p-5 sm:p-7">
+          <div>
+            <p className="font-[family-name:var(--font-geist-mono)] text-[0.65rem] uppercase tracking-wide text-cyan-300/80">
+              {t.articleView.relatedCtaLabel}
+            </p>
+            <p className="mt-1 font-[family-name:var(--font-display)] text-lg font-semibold text-white">
+              {relatedServiceTitle}
+            </p>
+          </div>
+          <Link
+            href={`/${locale}/services/${relatedService.slug[locale]}`}
+            className="group inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-white/90"
+          >
+            {t.articleView.relatedCtaAction}
+            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </Link>
         </div>
       </main>
     </div>

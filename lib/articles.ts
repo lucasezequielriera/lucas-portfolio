@@ -1,4 +1,5 @@
 import type { Locale } from "./dictionaries";
+import type { LandingId } from "./seo-landings";
 
 export type ArticleTextLocale = Exclude<Locale, "fr">;
 
@@ -15,6 +16,8 @@ export type Article = {
   excerpt: Record<ArticleTextLocale, string>;
   body: Record<ArticleTextLocale, string[]>;
   externalPosts: ExternalPost[];
+  /** Which service page this article's CTA should point to. */
+  relatedService: LandingId;
 };
 
 // Newest first.
@@ -54,6 +57,7 @@ export const articles: Article[] = [
       { platform: "Dev.to", url: "https://dev.to/lucasezequielriera/la-parte-de-la-ia-que-nadie-revisa-antes-de-conectarla-a-tu-negocio-369n" },
       { platform: "Medium", url: "https://medium.com/@lucasezequielriera/la-parte-de-la-ia-que-nadie-revisa-antes-de-conectarla-a-tu-negocio-29aed8aee0e3" },
     ],
+    relatedService: "ai",
   },
   {
     slug: "la-automatizacion-que-se-ve-bien-en-una-demo",
@@ -89,6 +93,7 @@ export const articles: Article[] = [
       { platform: "Dev.to", url: "https://dev.to/lucasezequielriera/la-automatizacion-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo-4e3h" },
       { platform: "Medium", url: "https://medium.com/@lucasezequielriera/la-automatizaci%C3%B3n-con-ia-que-sirve-no-es-la-que-se-ve-bien-en-una-demo-73252df2f39b" },
     ],
+    relatedService: "ai",
   },
 ];
 

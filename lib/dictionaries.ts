@@ -195,6 +195,8 @@ export interface Dictionary {
   articleView: {
     backToBlog: string;
     alsoPublishedOn: string;
+    relatedCtaLabel: string;
+    relatedCtaAction: string;
   };
   meta: {
     title: string;
@@ -436,6 +438,8 @@ const es: Dictionary = {
   articleView: {
     backToBlog: "← Todo el blog",
     alsoPublishedOn: "También publicado en",
+    relatedCtaLabel: "¿Te encontrás con esto en tu negocio?",
+    relatedCtaAction: "Ver servicio",
   },
   meta: {
     title: "Lucas Riera — Páginas web, sistemas e IA para negocios",
@@ -738,6 +742,8 @@ const en: Dictionary = {
   articleView: {
     backToBlog: "← All articles",
     alsoPublishedOn: "Also published on",
+    relatedCtaLabel: "Running into this in your own business?",
+    relatedCtaAction: "View service",
   },
   meta: {
     title: "Lucas Riera — Websites, business systems and AI",

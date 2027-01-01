@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { MessageCircle, Calendar, Instagram, X } from "lucide-react";
+import { MessageCircle, Calendar, X } from "lucide-react";
 import { getDictionary, locales, type Locale } from "@/lib/dictionaries";
 import { ContactForm } from "@/components/home/contact-form";
 import { useContactDrawer } from "./contact-drawer-context";
@@ -110,10 +110,10 @@ export function ContactDrawer() {
                 href="https://wa.me/34627043397"
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition-all hover:border-white/25 hover:bg-white/[0.06]"
+                className="group flex items-center gap-4 rounded-xl border border-cyan-300/30 bg-cyan-300/[0.06] p-4 transition-all hover:border-cyan-300/50 hover:bg-cyan-300/10"
               >
-                <div className="shrink-0 rounded-full border border-white/10 bg-white/[0.05] p-3">
-                  <MessageCircle className="h-5 w-5 text-white/80" />
+                <div className="shrink-0 rounded-full border border-cyan-300/30 bg-cyan-300/10 p-3">
+                  <MessageCircle className="h-5 w-5 text-cyan-300" />
                 </div>
                 <div>
                   <p className="font-medium text-white">WhatsApp</p>
@@ -132,20 +132,6 @@ export function ContactDrawer() {
                 <div>
                   <p className="font-medium text-white">{t.contact.scheduleCall}</p>
                   <p className="text-xs text-white/50">{t.contact.minutes}</p>
-                </div>
-              </a>
-              <a
-                href="https://instagram.com/lucasezequielriera"
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition-all hover:border-white/25 hover:bg-white/[0.06]"
-              >
-                <div className="shrink-0 rounded-full border border-white/10 bg-white/[0.05] p-3">
-                  <Instagram className="h-5 w-5 text-white/80" />
-                </div>
-                <div>
-                  <p className="font-medium text-white">Instagram</p>
-                  <p className="text-xs text-white/50">@lucasezequielriera</p>
                 </div>
               </a>
             </div>

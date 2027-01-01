@@ -115,21 +115,21 @@ export function HomeView({ locale }: { locale: Locale }) {
           className="animate-hero-rise mt-9 flex flex-wrap items-center justify-center gap-5"
           style={{ animationDelay: "1.05s" }}
         >
-          <Link
-            href={`/${locale}/proyectos`}
+          <button
+            onClick={openContact}
             className="group inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
           >
             {t.hero.ctaPrimary}
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </Link>
-          <button
-            onClick={openContact}
+          </button>
+          <Link
+            href={`/${locale}/proyectos`}
             className="group inline-flex items-center font-[family-name:var(--font-geist-mono)] text-sm tracking-wide text-white/80 transition hover:text-white"
           >
             <span className="transition-transform group-hover:-translate-x-1">[</span>
             <span className="px-1.5">{t.hero.ctaSecondary}</span>
             <span className="transition-transform group-hover:translate-x-1">]</span>
-          </button>
+          </Link>
         </div>
 
         <div

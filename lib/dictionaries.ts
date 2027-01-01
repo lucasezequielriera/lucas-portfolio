@@ -250,8 +250,8 @@ const es: Dictionary = {
     pitch: () =>
       "Desde 2020 construyendo reputación profesional nacional e internacional.",
     showcaseLabel: "Proyectos destacados",
-    ctaPrimary: "Ver lo que construí",
-    ctaSecondary: "Escríbeme",
+    ctaPrimary: "Escríbeme",
+    ctaSecondary: "Ver lo que construí",
     presence: "Presencia",
     videoAlt: "Video de Lucas Riera",
     currently: "Actualmente",
@@ -552,8 +552,8 @@ const en: Dictionary = {
     pitch: () =>
       "Since 2020, building a professional reputation nationally and internationally.",
     showcaseLabel: "Featured work",
-    ctaPrimary: "See what I built",
-    ctaSecondary: "Write to me",
+    ctaPrimary: "Write to me",
+    ctaSecondary: "See what I built",
     presence: "Presence",
     videoAlt: "Video of Lucas Riera",
     currently: "Currently",
@@ -843,8 +843,8 @@ const fr: Dictionary = {
     pitch: () =>
       "Depuis 2020, je construis une réputation professionnelle nationale et internationale.",
     showcaseLabel: "Projets phares",
-    ctaPrimary: "Voir ce que j'ai construit",
-    ctaSecondary: "Écrivez-moi",
+    ctaPrimary: "Écrivez-moi",
+    ctaSecondary: "Voir ce que j'ai construit",
     presence: "Presence",
     videoAlt: "Video de Lucas Riera",
     currently: "Actuellement",

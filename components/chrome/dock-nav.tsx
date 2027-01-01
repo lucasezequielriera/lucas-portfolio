@@ -68,7 +68,7 @@ export function DockNav({ locale }: { locale: Locale }) {
             onClick={() => {
               document.cookie = `locale=${loc};path=/;max-age=31536000`;
             }}
-            className={`rounded-full px-2 py-1 text-[0.65rem] font-medium tracking-wide transition ${
+            className={`inline-flex min-h-9 min-w-9 items-center justify-center rounded-full px-2.5 text-[0.65rem] font-medium tracking-wide transition ${
               currentLocaleLabel === loc.toUpperCase()
                 ? "bg-white/10 text-white"
                 : "text-white/50 hover:text-white/80"

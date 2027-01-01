@@ -42,7 +42,7 @@ export function Segmented({
               : {})}
             aria-selected={active}
             onClick={() => onChange(item.key)}
-            className={`relative shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 font-[family-name:var(--font-geist-mono)] text-[0.68rem] uppercase tracking-wide transition-colors ${
+            className={`relative flex min-h-9 shrink-0 items-center whitespace-nowrap rounded-full px-3.5 font-[family-name:var(--font-geist-mono)] text-[0.68rem] uppercase tracking-wide transition-colors ${
               active ? "text-black" : "text-white/50 hover:text-white/85"
             }`}
           >

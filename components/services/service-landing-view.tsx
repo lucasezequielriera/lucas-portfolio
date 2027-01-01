@@ -39,7 +39,7 @@ export function ServiceLandingView({
         <div className="min-h-0 flex-1 space-y-4 overflow-y-auto">
           <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl sm:p-6">
             <h2 className="text-lg font-semibold sm:text-xl">{entry.h2[loc]}</h2>
-            <ul className="mt-3 space-y-2.5 text-sm text-white/60">
+            <ul className="mt-3 max-w-2xl space-y-2.5 text-sm text-white/60">
               {entry.bulletPoints[loc].map((point) => (
                 <li key={point} className="flex gap-3">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300" />
@@ -53,7 +53,7 @@ export function ServiceLandingView({
             <h2 className="text-lg font-semibold sm:text-xl">
               {loc === "es" ? "Preguntas frecuentes" : loc === "fr" ? "Questions fréquentes" : "Frequently asked questions"}
             </h2>
-            <dl className="mt-3 space-y-4">
+            <dl className="mt-3 max-w-2xl space-y-4">
               {entry.faq[loc].map((item) => (
                 <div key={item.q}>
                   <dt className="text-sm font-medium text-white">{item.q}</dt>

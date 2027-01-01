@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
 export type SegmentedItem = {
   key: string;
@@ -24,6 +24,8 @@ export function Segmented({
   ariaLabel: string;
   linkedPanels?: boolean;
 }) {
+  const prefersReduced = useReducedMotion();
+
   return (
     <div
       role="tablist"
@@ -49,7 +51,7 @@ export function Segmented({
             {active && (
               <motion.span
                 layoutId="segmented-active"
-                transition={{ type: "spring", stiffness: 400, damping: 32 }}
+                transition={prefersReduced ? { duration: 0 } : { type: "spring", stiffness: 400, damping: 32 }}
                 className="absolute inset-0 rounded-full bg-white"
               />
             )}

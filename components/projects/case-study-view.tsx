@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ExternalLink, GraduationCap, MessageCircle, Palette } from "lucide-react";
 import { Segmented } from "@/components/ui/segmented";
 import { OpenContactButton } from "@/components/contact/open-contact-button";
@@ -18,6 +18,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
   const t = getDictionary(locale);
   const textLocale = locale === "es" ? "es" : "en";
   const colors = colorMap[project.color];
+  const prefersReduced = useReducedMotion();
   const hasMedia = project.media.length > 0;
   const [tab, setTab] = useState<TabKey>("resumen");
 
@@ -104,7 +105,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25 }}
+              transition={{ duration: prefersReduced ? 0 : 0.25 }}
               className="space-y-6"
             >
               {tab === "resumen" || !hasMedia ? (

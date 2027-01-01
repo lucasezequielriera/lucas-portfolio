@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { MessageCircle, Calendar, Instagram, X } from "lucide-react";
 import { getDictionary, locales, type Locale } from "@/lib/dictionaries";
 import { ContactForm } from "@/components/home/contact-form";
@@ -21,6 +21,7 @@ export function ContactDrawer() {
   const pathname = usePathname();
   const locale = localeFromPath(pathname);
   const t = getDictionary(locale);
+  const prefersReduced = useReducedMotion();
   const panelRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const previouslyFocused = useRef<HTMLElement | null>(null);
@@ -73,7 +74,7 @@ export function ContactDrawer() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
+            transition={{ duration: prefersReduced ? 0 : 0.2 }}
             onClick={close}
             className="fixed inset-0 z-[90] bg-black/75 backdrop-blur-sm"
             aria-hidden="true"
@@ -86,7 +87,7 @@ export function ContactDrawer() {
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
-            transition={{ type: "spring", stiffness: 320, damping: 34 }}
+            transition={prefersReduced ? { duration: 0 } : { type: "spring", stiffness: 320, damping: 34 }}
             className="fixed inset-y-0 right-0 z-[95] flex w-full max-w-lg flex-col overflow-y-auto border-l border-white/10 bg-black p-6 sm:p-8"
           >
             <div className="flex items-center justify-between">

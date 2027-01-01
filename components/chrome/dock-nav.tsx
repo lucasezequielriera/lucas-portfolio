@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Home, Fingerprint, LayoutGrid, Newspaper, MessageCircle } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { getLandingBySlug } from "@/lib/seo-landings";
@@ -35,6 +35,7 @@ export function DockNav({ locale }: { locale: Locale }) {
   const pathname = usePathname();
   const { open: openContact } = useContactDrawer();
   const [hovered, setHovered] = useState<string | null>(null);
+  const prefersReduced = useReducedMotion();
   const currentLocaleLabel = locale.toUpperCase();
 
   const homeLabel = locale === "es" ? "Inicio" : locale === "fr" ? "Accueil" : "Home";
@@ -104,7 +105,7 @@ export function DockNav({ locale }: { locale: Locale }) {
                 {active && (
                   <motion.span
                     layoutId="dock-active"
-                    transition={{ type: "spring", stiffness: 400, damping: 32 }}
+                    transition={prefersReduced ? { duration: 0 } : { type: "spring", stiffness: 400, damping: 32 }}
                     className="absolute inset-0 rounded-full bg-white/10"
                   />
                 )}
@@ -119,6 +120,7 @@ export function DockNav({ locale }: { locale: Locale }) {
                     aria-hidden="true"
                     initial={{ opacity: 0, y: 4 }}
                     animate={{ opacity: 1, y: 0 }}
+                    transition={prefersReduced ? { duration: 0 } : undefined}
                     className="absolute -top-8 whitespace-nowrap rounded-md bg-black/80 px-2 py-1 font-[family-name:var(--font-geist-mono)] text-[0.62rem] uppercase tracking-wider text-white/80"
                   >
                     {item.label}
@@ -144,6 +146,7 @@ export function DockNav({ locale }: { locale: Locale }) {
                 aria-hidden="true"
                 initial={{ opacity: 0, y: 4 }}
                 animate={{ opacity: 1, y: 0 }}
+                transition={prefersReduced ? { duration: 0 } : undefined}
                 className="absolute -top-8 whitespace-nowrap rounded-md bg-black/80 px-2 py-1 font-[family-name:var(--font-geist-mono)] text-[0.62rem] uppercase tracking-wider text-white/80"
               >
                 {t.nav.contacto}

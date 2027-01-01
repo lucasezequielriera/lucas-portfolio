@@ -24,6 +24,7 @@ describe("projects", () => {
       expect(["emerald", "sky", "violet", "amber", "rose", "kolibri"]).toContain(
         p.color
       );
+      expect(["client", "own"]).toContain(p.ownership);
     }
   });
 

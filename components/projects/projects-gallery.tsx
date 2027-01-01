@@ -62,7 +62,12 @@ function ProjectDetail({
               </div>
             ) : null}
             <div>
-              <h2 className="text-lg font-semibold text-white sm:text-xl">{project.name}</h2>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="text-lg font-semibold text-white sm:text-xl">{project.name}</h2>
+                <span className="rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 text-[0.65rem] font-medium uppercase tracking-wide text-white/50">
+                  {project.ownership === "client" ? t.caseStudy.ownershipClient : t.caseStudy.ownershipOwn}
+                </span>
+              </div>
               <p className="text-xs text-white/50">
                 {t.caseStudy.builtIn} {project.year}
               </p>

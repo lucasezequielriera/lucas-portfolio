@@ -59,9 +59,14 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
               </div>
             ) : null}
             <div>
-              <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-[-0.02em]">
-                {project.name}
-              </h1>
+              <div className="flex flex-wrap items-center gap-2">
+                <h1 className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-[-0.02em]">
+                  {project.name}
+                </h1>
+                <span className="rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 text-[0.65rem] font-medium uppercase tracking-wide text-white/50">
+                  {project.ownership === "client" ? t.caseStudy.ownershipClient : t.caseStudy.ownershipOwn}
+                </span>
+              </div>
               <p className="text-xs text-white/50">
                 {t.caseStudy.builtIn} {project.year} · {t.caseStudy.createdBy}
               </p>

@@ -172,6 +172,8 @@ export interface Dictionary {
     backToProjects: string;
     builtIn: string;
     createdBy: string;
+    ownershipClient: string;
+    ownershipOwn: string;
   };
   notFound: {
     title: string;
@@ -413,6 +415,8 @@ const es: Dictionary = {
     backToProjects: "← Todos los proyectos",
     builtIn: "Construido en",
     createdBy: "Creado por Lucas Riera",
+    ownershipClient: "Cliente",
+    ownershipOwn: "Producto propio",
   },
   notFound: {
     title: "Página no encontrada",
@@ -717,6 +721,8 @@ const en: Dictionary = {
     backToProjects: "← All projects",
     builtIn: "Built in",
     createdBy: "Created by Lucas Riera",
+    ownershipClient: "Client work",
+    ownershipOwn: "Own product",
   },
   notFound: {
     title: "Page not found",
@@ -989,6 +995,8 @@ const fr: Dictionary = {
     backToProjects: "← Tous les projets",
     builtIn: "Construit en",
     createdBy: "Cree par Lucas Riera",
+    ownershipClient: "Projet client",
+    ownershipOwn: "Produit personnel",
   },
   notFound: {
     ...en.notFound,

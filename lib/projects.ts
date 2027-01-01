@@ -27,6 +27,7 @@ export type Project = {
    */
   logoInset?: "roomy";
   icon?: "graduation-cap" | "palette";
+  ownership: "client" | "own";
 };
 
 // Newest first, matching how the gallery and the timeline both read now.
@@ -60,6 +61,7 @@ export const projects: Project[] = [
     ],
     color: "emerald",
     logo: "/areta-a.png",
+    ownership: "client",
   },
   {
     name: "FitPlan AI",
@@ -92,6 +94,7 @@ export const projects: Project[] = [
     color: "sky",
     logo: "/fitplan-ai-logo.png",
     logoInset: "roomy",
+    ownership: "own",
   },
   {
     name: "Sandra Lorden",
@@ -123,6 +126,7 @@ export const projects: Project[] = [
     ],
     color: "rose",
     icon: "palette",
+    ownership: "client",
   },
   {
     name: "Kolibrí",
@@ -150,6 +154,7 @@ export const projects: Project[] = [
     media: [],
     color: "kolibri",
     logo: "/kolibri-logo.png",
+    ownership: "own",
   },
   {
     name: "WebEducationLab",
@@ -181,6 +186,7 @@ export const projects: Project[] = [
     ],
     color: "violet",
     icon: "graduation-cap",
+    ownership: "own",
   },
   {
     name: "Synapsis",
@@ -212,6 +218,7 @@ export const projects: Project[] = [
     ],
     color: "amber",
     logo: "/synapsis-logo.png",
+    ownership: "client",
   },
   {
     name: "WebFinanceLab",
@@ -243,5 +250,6 @@ export const projects: Project[] = [
     ],
     color: "emerald",
     logo: "/webfinancelab-logo.png",
+    ownership: "own",
   },
 ];

@@ -516,3 +516,9 @@ export const landingEntries: LandingEntry[] = [
 export function getLandingBySlug(locale: LandingLocale, slug: string) {
   return landingEntries.find((entry) => entry.slug[locale] === slug);
 }
+
+export function getLandingById(id: LandingId): LandingEntry {
+  const entry = landingEntries.find((candidate) => candidate.id === id);
+  if (!entry) throw new Error(`No landing entry registered for id "${id}"`);
+  return entry;
+}

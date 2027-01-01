@@ -3,14 +3,14 @@
 import Link from "next/link";
 import { Terminal, Sparkles, Compass } from "lucide-react";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
-import { landingEntries } from "@/lib/seo-landings";
+import { getLandingById } from "@/lib/seo-landings";
 
 export function ServicesPanel({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
-  const webappsSlug = landingEntries.find((e) => e.id === "webapps")?.slug[locale] ?? "";
-  const aiSlug = landingEntries.find((e) => e.id === "ai")?.slug[locale] ?? "";
-  const consultingSlug = landingEntries.find((e) => e.id === "consulting")?.slug[locale] ?? "";
-  const remoteSlug = landingEntries.find((e) => e.id === "remote")?.slug[locale] ?? "";
+  const webappsSlug = getLandingById("webapps").slug[locale];
+  const aiSlug = getLandingById("ai").slug[locale];
+  const consultingSlug = getLandingById("consulting").slug[locale];
+  const remoteSlug = getLandingById("remote").slug[locale];
 
   const cards = [
     { href: `/${locale}/services/${webappsSlug}`, icon: Terminal, color: "cyan", title: t.services.saasTitle, desc: t.services.saasDescription },

@@ -8,7 +8,7 @@ import { SocialLinks } from "./social-links";
 import { useContactDrawer } from "@/components/contact/contact-drawer-context";
 import { getDictionary, type Locale } from "@/lib/dictionaries";
 import { projects } from "@/lib/projects";
-import { landingEntries } from "@/lib/seo-landings";
+import { getLandingById } from "@/lib/seo-landings";
 
 /**
  * Reveals the headline word by word. The stagger is a CSS delay rather than an
@@ -60,10 +60,10 @@ export function HomeView({ locale }: { locale: Locale }) {
   const yearsOfExperience = new Date().getFullYear() - 2020;
   const wordCount = t.hero.h1.trim().split(" ").length;
 
-  const webapps = landingEntries.find((e) => e.id === "webapps")!;
-  const ai = landingEntries.find((e) => e.id === "ai")!;
-  const consulting = landingEntries.find((e) => e.id === "consulting")!;
-  const remote = landingEntries.find((e) => e.id === "remote")!;
+  const webapps = getLandingById("webapps");
+  const ai = getLandingById("ai");
+  const consulting = getLandingById("consulting");
+  const remote = getLandingById("remote");
   const remoteHourLabel =
     locale === "es" ? "Desde 30 USD/hora" : locale === "fr" ? "À partir de 30 $ USD/heure" : "From $30 USD/hour";
 

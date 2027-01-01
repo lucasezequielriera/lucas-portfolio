@@ -138,9 +138,9 @@ export function DockNav({ locale }: { locale: Locale }) {
             onBlur={() => setHovered(null)}
             onClick={openContact}
             aria-label={t.nav.contacto}
-            className="relative flex h-10 w-10 items-center justify-center rounded-full transition sm:h-11 sm:w-11"
+            className="relative flex h-10 w-10 items-center justify-center rounded-full bg-cyan-300/10 transition hover:bg-cyan-300/20 sm:h-11 sm:w-11"
           >
-            <MessageCircle aria-hidden="true" className="h-4 w-4 text-white/50 transition hover:text-white/90" />
+            <MessageCircle aria-hidden="true" className="h-4 w-4 text-cyan-300 transition hover:text-cyan-200" />
             {hovered === "contact" && (
               <motion.span
                 aria-hidden="true"

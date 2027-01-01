@@ -97,7 +97,7 @@ export function HomeView({ locale }: { locale: Locale }) {
           <RoleSignature delay={0.15} locale={locale} />
         </div>
 
-        <h1 className="max-w-4xl font-[family-name:var(--font-display)] text-[2.5rem] font-bold leading-[1.04] tracking-[-0.03em] text-white sm:text-5xl lg:text-7xl">
+        <h1 className="max-w-4xl font-[family-name:var(--font-display)] text-[2.5rem] font-bold leading-[1.04] tracking-[-0.03em] text-white sm:text-5xl md:text-6xl lg:text-7xl">
           <RevealWords text={t.hero.h1} startDelay={0.1} />
           <RevealWords text={t.hero.h1Accent} startDelay={0.1 + wordCount * 0.055} accent />
         </h1>

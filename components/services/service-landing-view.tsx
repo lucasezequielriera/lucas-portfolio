@@ -5,7 +5,6 @@ import { ArrowUpRight } from "lucide-react";
 import { OpenContactButton } from "@/components/contact/open-contact-button";
 import type { LandingEntry, LandingLocale } from "@/lib/seo-landings";
 import { landingEntries } from "@/lib/seo-landings";
-import type { Locale } from "@/lib/dictionaries";
 
 export function ServiceLandingView({
   locale,

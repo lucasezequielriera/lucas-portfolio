@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { track } from "@vercel/analytics/react";
 import { MessageCircle, Calendar, X } from "lucide-react";
 import { getDictionary, locales, type Locale } from "@/lib/dictionaries";
 import { ContactForm } from "@/components/home/contact-form";
@@ -110,6 +111,7 @@ export function ContactDrawer() {
                 href="https://wa.me/34627043397"
                 target="_blank"
                 rel="noreferrer"
+                onClick={() => track("contact_click", { channel: "whatsapp" })}
                 className="group flex items-center gap-4 rounded-xl border border-cyan-300/30 bg-cyan-300/[0.06] p-4 transition-all hover:border-cyan-300/50 hover:bg-cyan-300/10"
               >
                 <div className="shrink-0 rounded-full border border-cyan-300/30 bg-cyan-300/10 p-3">
@@ -124,6 +126,7 @@ export function ContactDrawer() {
                 href="https://calendly.com/lucasezequielriera-phfi/30min"
                 target="_blank"
                 rel="noreferrer"
+                onClick={() => track("contact_click", { channel: "calendly" })}
                 className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition-all hover:border-white/25 hover:bg-white/[0.06]"
               >
                 <div className="shrink-0 rounded-full border border-white/10 bg-white/[0.05] p-3">

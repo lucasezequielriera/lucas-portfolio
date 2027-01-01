@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import { track } from "@vercel/analytics/react";
 import { Send, Loader2, CheckCircle2, AlertCircle } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -107,6 +108,7 @@ export function ContactForm({ t }: { t: Dictionary }) {
         setStatus("error");
         return;
       }
+      track("contact_click", { channel: "form" });
       setStatus("success");
       setForm({ name: "", email: "", message: "" });
       setTouched({});

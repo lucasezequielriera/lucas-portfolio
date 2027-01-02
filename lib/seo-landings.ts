@@ -14,10 +14,10 @@ export type LandingEntry = {
   keywords: Record<LandingLocale, string[]>;
   faq: Record<LandingLocale, FaqItem[]>;
   /** Lowest entry price, used both for the on-page badge and the schema.org Offer. */
-  priceUSD: number;
+  priceEUR: number;
   priceUnit: "project" | "hour";
   /** Only set for the remote service, which also quotes a full-time monthly rate. */
-  priceUSDMonthly?: number;
+  priceEURMonthly?: number;
   priceLabel: Record<LandingLocale, string>;
 };
 
@@ -87,7 +87,7 @@ export const landingEntries: LandingEntry[] = [
       es: [
         {
           q: "¿Cuánto cuesta una aplicación web a medida?",
-          a: "Arranca desde 350 USD. Para algo más grande, con varias piezas como pagos o paneles de administración, el precio sube según el alcance, pero te paso el número concreto antes de empezar, no al final.",
+          a: "Arranca desde 350 €. Para algo más grande, con varias piezas como pagos o paneles de administración, el precio sube según el alcance, pero te paso el número concreto antes de empezar, no al final.",
         },
         {
           q: "¿Cuánto tarda el desarrollo?",
@@ -105,7 +105,7 @@ export const landingEntries: LandingEntry[] = [
       en: [
         {
           q: "How much does a custom web application cost?",
-          a: "Starts at $350 USD. For something bigger, with payments or an admin panel, the price goes up with scope, but you get a concrete number before we start, not at the end.",
+          a: "Starts at €350. For something bigger, with payments or an admin panel, the price goes up with scope, but you get a concrete number before we start, not at the end.",
         },
         {
           q: "How long does development take?",
@@ -123,7 +123,7 @@ export const landingEntries: LandingEntry[] = [
       fr: [
         {
           q: "Combien coute une application web sur mesure ?",
-          a: "À partir de 350 $ USD. Pour quelque chose de plus grand, avec des paiements ou un panneau d'administration, le prix augmente selon l'ampleur, mais vous avez un chiffre concret avant de commencer, pas à la fin.",
+          a: "À partir de 350 €. Pour quelque chose de plus grand, avec des paiements ou un panneau d'administration, le prix augmente selon l'ampleur, mais vous avez un chiffre concret avant de commencer, pas à la fin.",
         },
         {
           q: "Combien de temps prend le développement ?",
@@ -139,12 +139,12 @@ export const landingEntries: LandingEntry[] = [
         },
       ],
     },
-    priceUSD: 350,
+    priceEUR: 350,
     priceUnit: "project",
     priceLabel: {
-      es: "Desde 350 USD",
-      en: "From $350 USD",
-      fr: "À partir de 350 $ USD",
+      es: "Desde 350 €",
+      en: "From €350",
+      fr: "À partir de 350 €",
     },
   },
   {
@@ -200,7 +200,7 @@ export const landingEntries: LandingEntry[] = [
       es: [
         {
           q: "¿Cuánto cuesta una solución con IA?",
-          a: "Arranca desde 50 USD para una integración puntual. Un asistente interno completo o un modelo metido dentro del producto cuesta más según el alcance, pero te paso el número exacto después de ver qué necesitas.",
+          a: "Arranca desde 50 € para una integración puntual. Un asistente interno completo o un modelo metido dentro del producto cuesta más según el alcance, pero te paso el número exacto después de ver qué necesitas.",
         },
         {
           q: "¿Qué tipo de proyectos de IA haces?",
@@ -222,7 +222,7 @@ export const landingEntries: LandingEntry[] = [
       en: [
         {
           q: "How much does an AI solution cost?",
-          a: "Starts at $50 USD for a single integration. A full internal assistant or a model built into the product costs more depending on scope, but you get the exact number after I see what you need.",
+          a: "Starts at €50 for a single integration. A full internal assistant or a model built into the product costs more depending on scope, but you get the exact number after I see what you need.",
         },
         {
           q: "What kind of AI projects do you build?",
@@ -244,7 +244,7 @@ export const landingEntries: LandingEntry[] = [
       fr: [
         {
           q: "Combien coûte une solution IA ?",
-          a: "À partir de 50 $ USD pour une intégration ponctuelle. Un assistant interne complet ou un modèle intégré au produit coûte plus cher selon l'ampleur, mais vous avez le chiffre exact une fois que j'ai vu ce dont vous avez besoin.",
+          a: "À partir de 50 € pour une intégration ponctuelle. Un assistant interne complet ou un modèle intégré au produit coûte plus cher selon l'ampleur, mais vous avez le chiffre exact une fois que j'ai vu ce dont vous avez besoin.",
         },
         {
           q: "Quel type de projets IA réalisez-vous ?",
@@ -264,12 +264,12 @@ export const landingEntries: LandingEntry[] = [
         },
       ],
     },
-    priceUSD: 50,
+    priceEUR: 50,
     priceUnit: "project",
     priceLabel: {
-      es: "Desde 50 USD",
-      en: "From $50 USD",
-      fr: "À partir de 50 $ USD",
+      es: "Desde 50 €",
+      en: "From €50",
+      fr: "À partir de 50 €",
     },
   },
   {
@@ -325,7 +325,7 @@ export const landingEntries: LandingEntry[] = [
       es: [
         {
           q: "¿Cuánto cuesta una consultoría?",
-          a: "Arranca desde 30 USD. Una revisión puntual de arquitectura o rendimiento se cobra desde ese piso; un acompañamiento más seguido se acuerda aparte.",
+          a: "Arranca desde 30 €. Una revisión puntual de arquitectura o rendimiento se cobra desde ese piso; un acompañamiento más seguido se acuerda aparte.",
         },
         {
           q: "¿Para qué sirve una consultoría técnica si ya tengo un equipo de desarrollo?",
@@ -347,7 +347,7 @@ export const landingEntries: LandingEntry[] = [
       en: [
         {
           q: "How much does consulting cost?",
-          a: "Starts at $30 USD. A one-off architecture or performance review is billed from that floor; more regular involvement is agreed on separately.",
+          a: "Starts at €30. A one-off architecture or performance review is billed from that floor; more regular involvement is agreed on separately.",
         },
         {
           q: "What's the point of technical consulting if I already have a dev team?",
@@ -369,7 +369,7 @@ export const landingEntries: LandingEntry[] = [
       fr: [
         {
           q: "Combien coûte le conseil technique ?",
-          a: "À partir de 30 $ USD. Une revue ponctuelle d'architecture ou de performance est facturée à partir de ce tarif ; un accompagnement plus régulier se discute séparément.",
+          a: "À partir de 30 €. Une revue ponctuelle d'architecture ou de performance est facturée à partir de ce tarif ; un accompagnement plus régulier se discute séparément.",
         },
         {
           q: "A quoi sert le conseil technique si j'ai déjà une équipe de développement ?",
@@ -389,12 +389,12 @@ export const landingEntries: LandingEntry[] = [
         },
       ],
     },
-    priceUSD: 30,
+    priceEUR: 30,
     priceUnit: "project",
     priceLabel: {
-      es: "Desde 30 USD",
-      en: "From $30 USD",
-      fr: "À partir de 30 $ USD",
+      es: "Desde 30 €",
+      en: "From €30",
+      fr: "À partir de 30 €",
     },
   },
   {
@@ -454,7 +454,7 @@ export const landingEntries: LandingEntry[] = [
         },
         {
           q: "¿Facturas por hora o por proyecto?",
-          a: "30 USD la hora, o 5.000 USD el mes si es full-time. Lo ajustamos según cómo te convenga facturar a ti.",
+          a: "30 € la hora, o 5.000 € el mes si es full-time. Lo ajustamos según cómo te convenga facturar a ti.",
         },
         {
           q: "¿Te sumas a un equipo que ya existe o trabajas en proyectos independientes?",
@@ -472,7 +472,7 @@ export const landingEntries: LandingEntry[] = [
         },
         {
           q: "Do you bill hourly or per project?",
-          a: "$30 USD per hour, or $5,000 USD per month for full-time. We adjust it to whatever billing setup works for you.",
+          a: "€30 per hour, or €5,000 per month for full-time. We adjust it to whatever billing setup works for you.",
         },
         {
           q: "Do you join an existing team or work on independent projects?",
@@ -490,7 +490,7 @@ export const landingEntries: LandingEntry[] = [
         },
         {
           q: "Facturez-vous à l'heure ou au projet ?",
-          a: "30 $ USD de l'heure, ou 5 000 $ USD par mois en full-time. On l'ajuste selon ce qui vous convient le mieux.",
+          a: "30 € de l'heure, ou 5 000 € par mois en full-time. On l'ajuste selon ce qui vous convient le mieux.",
         },
         {
           q: "Rejoignez-vous une équipe existante ou travaillez-vous sur des projets indépendants ?",
@@ -502,13 +502,13 @@ export const landingEntries: LandingEntry[] = [
         },
       ],
     },
-    priceUSD: 30,
+    priceEUR: 30,
     priceUnit: "hour",
-    priceUSDMonthly: 5000,
+    priceEURMonthly: 5000,
     priceLabel: {
-      es: "30 USD/hora · 5.000 USD/mes",
-      en: "$30/hour · $5,000/month",
-      fr: "30 $ USD/heure · 5 000 $ USD/mois",
+      es: "30 €/hora · 5.000 €/mes",
+      en: "€30/hour · €5,000/month",
+      fr: "30 €/heure · 5 000 €/mois",
     },
   },
 ];

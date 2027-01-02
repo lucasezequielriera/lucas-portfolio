@@ -84,35 +84,35 @@ export default async function ServiceLandingPage({ params }: Props) {
   // The remote service quotes both an hourly and a full-time monthly rate;
   // every other service quotes a single project starting price.
   const offers =
-    entry.priceUnit === "hour" && entry.priceUSDMonthly
+    entry.priceUnit === "hour" && entry.priceEURMonthly
       ? [
           {
             "@type": "Offer",
-            priceCurrency: "USD",
-            price: entry.priceUSD,
+            priceCurrency: "EUR",
+            price: entry.priceEUR,
             priceSpecification: {
               "@type": "UnitPriceSpecification",
-              price: entry.priceUSD,
-              priceCurrency: "USD",
+              price: entry.priceEUR,
+              priceCurrency: "EUR",
               unitCode: "HUR",
             },
           },
           {
             "@type": "Offer",
-            priceCurrency: "USD",
-            price: entry.priceUSDMonthly,
+            priceCurrency: "EUR",
+            price: entry.priceEURMonthly,
             priceSpecification: {
               "@type": "UnitPriceSpecification",
-              price: entry.priceUSDMonthly,
-              priceCurrency: "USD",
+              price: entry.priceEURMonthly,
+              priceCurrency: "EUR",
               unitCode: "MON",
             },
           },
         ]
       : {
           "@type": "Offer",
-          priceCurrency: "USD",
-          price: entry.priceUSD,
+          priceCurrency: "EUR",
+          price: entry.priceEUR,
         };
 
   return (

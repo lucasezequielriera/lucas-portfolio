@@ -65,7 +65,7 @@ export function HomeView({ locale }: { locale: Locale }) {
   const consulting = getLandingById("consulting");
   const remote = getLandingById("remote");
   const remoteHourLabel =
-    locale === "es" ? "Desde 30 USD/hora" : locale === "fr" ? "À partir de 30 $ USD/heure" : "From $30 USD/hour";
+    locale === "es" ? "Desde 30 €/hora" : locale === "fr" ? "À partir de 30 €/heure" : "From €30/hour";
 
   const shortLabel = {
     webapps: "Web",

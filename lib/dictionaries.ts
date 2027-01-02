@@ -889,6 +889,17 @@ const fr: Dictionary = {
     ctaDescription: "Si vous avez une idée, dites-moi de quoi il s'agit.",
     ctaButton: "Parlons",
   },
+  experience: {
+    label: "Expérience professionnelle",
+    title: "Où j'ai travaillé.",
+    years3: "3 ans",
+    years2: "2 ans",
+    year1: "1 an",
+    months: "Mois",
+    present: "aujourd'hui",
+    srDescription:
+      "Chronologie professionnelle montrant l'expérience de travail de 2019 à aujourd'hui.",
+  },
   stack: {
     ...en.stack,
     label: "Stack",
@@ -1012,6 +1023,19 @@ const fr: Dictionary = {
     projectsDescription: "Impossible de charger ce projet. Veuillez réessayer.",
     tryAgain: "Réessayer",
     goHome: "Retour à l'accueil",
+  },
+  blogPage: {
+    count: (n) => `${n} articles`,
+    title: "Ce que j'écris.",
+    description:
+      "Notes sur l'IA, la sécurité et l'automatisation, par quelqu'un qui les construit, pas seulement qui en parle.",
+    backHome: "← Retour à l'accueil",
+  },
+  articleView: {
+    backToBlog: "← Tous les articles",
+    alsoPublishedOn: "Également publié sur",
+    relatedCtaLabel: "Vous retrouvez ça dans votre entreprise ?",
+    relatedCtaAction: "Voir le service",
   },
   meta: {
     ...en.meta,

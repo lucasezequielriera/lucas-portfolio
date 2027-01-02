@@ -74,15 +74,17 @@ function ProjectDetail({
             </div>
           </div>
           <div className="flex items-center gap-2">
-            <a
-              href={project.url}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/40 px-3 py-1.5 text-xs font-medium text-white/70 transition hover:border-white/40"
-            >
-              {t.caseStudy.visitSite}
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
+            {project.url && (
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/40 px-3 py-1.5 text-xs font-medium text-white/70 transition hover:border-white/40"
+              >
+                {t.caseStudy.visitSite}
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            )}
             <Link
               href={`/${locale}/proyectos/${project.slug}`}
               className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition ${colors.ctaBg}`}

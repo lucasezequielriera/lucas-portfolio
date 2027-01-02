@@ -77,15 +77,17 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
               <MessageCircle className="h-3.5 w-3.5" />
               {t.nav.contacto}
             </OpenContactButton>
-            <a
-              href={project.url}
-              target="_blank"
-              rel="noreferrer"
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${colors.ctaBg}`}
-            >
-              {t.caseStudy.visitSite}
-              <ExternalLink className="h-3.5 w-3.5" />
-            </a>
+            {project.url && (
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${colors.ctaBg}`}
+              >
+                {t.caseStudy.visitSite}
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            )}
           </div>
         </div>
 

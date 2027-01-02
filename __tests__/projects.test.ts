@@ -10,7 +10,7 @@ describe("projects", () => {
     for (const p of projects) {
       expect(p.name).toBeTruthy();
       expect(p.slug).toBeTruthy();
-      expect(p.url).toMatch(/^https?:\/\//);
+      if (p.url !== undefined) expect(p.url).toMatch(/^https?:\/\//);
       expect(p.description.es).toBeTruthy();
       expect(p.description.en).toBeTruthy();
       expect(p.longDescription.es).toBeTruthy();

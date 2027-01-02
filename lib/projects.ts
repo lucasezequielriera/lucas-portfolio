@@ -9,7 +9,8 @@ type ProjectTextLocale = Exclude<Locale, "fr">;
 export type Project = {
   name: string;
   slug: string;
-  url: string;
+  /** Omitted when the live site is no longer reachable — don't link out to a dead domain. */
+  url?: string;
   description: Record<ProjectTextLocale, string>;
   longDescription: Record<ProjectTextLocale, string>;
   problem: Record<ProjectTextLocale, string>;
@@ -66,7 +67,6 @@ export const projects: Project[] = [
   {
     name: "FitPlan AI",
     slug: "fitplan-ai",
-    url: "https://www.fitplan-ai.com",
     year: 2026,
     appCategory: "HealthApplication",
     description: {
@@ -223,7 +223,6 @@ export const projects: Project[] = [
   {
     name: "WebFinanceLab",
     slug: "webfinancelab",
-    url: "https://www.webfinancelab.com",
     year: 2025,
     appCategory: "FinanceApplication",
     description: {

@@ -218,7 +218,6 @@ export default async function LocaleLayout({
               : "Lucas Riera — Web Development",
             url: "https://www.lucasriera.com",
             description: t.meta.ogDescription(),
-            priceRange: "$",
             address: {
               "@type": "PostalAddress",
               addressLocality: "Madrid",

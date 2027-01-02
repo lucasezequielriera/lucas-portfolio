@@ -10,24 +10,30 @@ export async function generateMetadata({
   const { locale } = await params;
   const isEs = locale === "es";
   const isFr = locale === "fr";
+  const title = isEs
+    ? "Proyectos — Lucas Riera"
+    : isFr
+      ? "Projets — Lucas Riera"
+      : "Projects — Lucas Riera";
+  const description = isEs
+    ? "Siete productos en producción de principio a fin: plataformas SaaS, sistemas web y apps con IA. Problema, solución y stack de cada uno."
+    : isFr
+      ? "Sept produits en production construits de bout en bout : plateformes SaaS, systèmes web et applications IA. Problème, solution et stack technique de chacun."
+      : "Seven products in production, built end to end: SaaS platforms, web systems and AI applications. The problem, the solution and the stack behind each one.";
   return {
-    title: isEs
-      ? "Proyectos — Lucas Riera"
-      : isFr
-        ? "Projets — Lucas Riera"
-        : "Projects — Lucas Riera",
-    description: isEs
-      ? "Siete productos en producción construidos de principio a fin: plataformas SaaS, sistemas web y aplicaciones con IA. Problema, solución y stack técnico de cada uno."
-      : isFr
-        ? "Sept produits en production construits de bout en bout : plateformes SaaS, systèmes web et applications IA. Problème, solution et stack technique de chacun."
-        : "Seven products in production, built end to end: SaaS platforms, web systems and AI applications. The problem, the solution and the stack behind each one.",
+    title,
+    description,
     openGraph: {
-      title: isEs
-        ? "Proyectos — Lucas Riera"
-        : isFr
-          ? "Projets — Lucas Riera"
-          : "Projects — Lucas Riera",
+      title,
+      description,
       url: `https://www.lucasriera.com/${locale}/proyectos`,
+      images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/og-image.png"],
     },
     alternates: {
       canonical: `/${locale}/proyectos`,

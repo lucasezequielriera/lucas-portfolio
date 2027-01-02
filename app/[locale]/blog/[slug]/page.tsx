@@ -31,12 +31,21 @@ export async function generateMetadata({
       publishedTime: article.date,
       images: [{ url: "/og-image.png", width: 1200, height: 630 }],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title[textLocale],
+      description: article.excerpt[textLocale],
+      images: ["/og-image.png"],
+    },
     alternates: {
-      canonical: `/${locale}/blog/${slug}`,
+      // article.title/excerpt/body don't have real French copy (ArticleTextLocale
+      // excludes "fr") — /fr serves the English text under French chrome, so its
+      // canonical points at the English URL instead of asserting itself as a
+      // distinct version.
+      canonical: locale === "fr" ? `/en/blog/${slug}` : `/${locale}/blog/${slug}`,
       languages: {
         es: `/es/blog/${slug}`,
         en: `/en/blog/${slug}`,
-        fr: `/fr/blog/${slug}`,
         "x-default": `/es/blog/${slug}`,
       },
     },

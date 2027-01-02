@@ -14,6 +14,15 @@ export async function generateMetadata({
     // Todavía es una página de relleno: indexarla sólo aporta contenido pobre
     // al dominio. Quitar el noindex cuando tenga contenido real.
     robots: { index: false, follow: true },
+    alternates: {
+      canonical: `/${locale}/proyectos/fit-travel`,
+      languages: {
+        es: "/es/proyectos/fit-travel",
+        en: "/en/proyectos/fit-travel",
+        fr: "/fr/proyectos/fit-travel",
+        "x-default": "/es/proyectos/fit-travel",
+      },
+    },
   };
 }
 

@@ -11,7 +11,26 @@ export async function generateMetadata({
   const t = getDictionary(locale as Locale);
   return {
     title: `${t.legal.privacyTitle} — Lucas Riera`,
+    description:
+      locale === "es"
+        ? "Qué datos recoge lucasriera.com, para qué se usan y cómo ejercer tus derechos de acceso, rectificación o supresión."
+        : locale === "fr"
+          ? "Quelles données lucasriera.com collecte, comment elles sont utilisées et comment exercer vos droits."
+          : "What data lucasriera.com collects, how it's used, and how to exercise your rights of access, rectification or erasure.",
     robots: { index: true, follow: true },
+    openGraph: {
+      title: `${t.legal.privacyTitle} — Lucas Riera`,
+      url: `https://www.lucasriera.com/${locale}/privacidad`,
+    },
+    alternates: {
+      canonical: `/${locale}/privacidad`,
+      languages: {
+        es: "/es/privacidad",
+        en: "/en/privacidad",
+        fr: "/fr/privacidad",
+        "x-default": "/es/privacidad",
+      },
+    },
   };
 }
 

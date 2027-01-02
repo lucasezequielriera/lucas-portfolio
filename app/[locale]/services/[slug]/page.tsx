@@ -65,6 +65,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: entry.description[loc],
       url: `https://www.lucasriera.com${canonical}`,
       siteName: "Lucas Riera",
+      images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: entry.title[loc],
+      description: entry.description[loc],
+      images: ["/og-image.png"],
     },
   };
 }

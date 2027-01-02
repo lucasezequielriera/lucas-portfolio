@@ -20,31 +20,45 @@ export async function generateMetadata({
   if (!project) return {};
 
   const textLocale = locale === "es" ? "es" : "en";
+  const title = `${project.name} — Lucas Riera`;
+  const ogImage =
+    project.media.length > 0 && project.media[0].type === "image"
+      ? [
+          {
+            url: project.media[0].src,
+            width: 1280,
+            height: 720,
+            alt: project.name,
+          },
+        ]
+      : [{ url: "/og-image.png", width: 1200, height: 630 }];
   return {
-    title: `${project.name} — Lucas Riera`,
+    title,
     description: project.description[textLocale],
     openGraph: {
-      title: `${project.name} — Lucas Riera`,
+      title,
       description: project.longDescription[textLocale],
       url: `https://www.lucasriera.com/${locale}/proyectos/${slug}`,
-      images:
-        project.media.length > 0 && project.media[0].type === "image"
-          ? [
-              {
-                url: project.media[0].src,
-                width: 1280,
-                height: 720,
-                alt: project.name,
-              },
-            ]
-          : [{ url: "/og-image.png", width: 1200, height: 630 }],
+      images: ogImage,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: project.longDescription[textLocale],
+      images: [ogImage[0].url],
     },
     alternates: {
-      canonical: `/${locale}/proyectos/${slug}`,
+      // project.description/longDescription/problem/solution don't have real French
+      // copy (ProjectTextLocale excludes "fr") — /fr serves the English text under
+      // French chrome, so its canonical points at the English URL instead of
+      // asserting itself as a distinct version.
+      canonical:
+        locale === "fr"
+          ? `/en/proyectos/${slug}`
+          : `/${locale}/proyectos/${slug}`,
       languages: {
         es: `/es/proyectos/${slug}`,
         en: `/en/proyectos/${slug}`,
-        fr: `/fr/proyectos/${slug}`,
         "x-default": `/es/proyectos/${slug}`,
       },
     },

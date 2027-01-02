@@ -51,12 +51,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...projects.flatMap((p) =>
       entry((l) => `/${l}/proyectos/${p.slug}`, {
         priority: byLocale(0.7, 0.65),
+        // Matches the dateCreated convention already used in this project's
+        // SoftwareApplication JSON-LD (app/[locale]/proyectos/[slug]/page.tsx).
+        lastModified: new Date(p.year, 0, 1),
       })
     ),
 
     ...articles.flatMap((a) =>
       entry((l) => `/${l}/blog/${a.slug}`, {
         priority: byLocale(0.65, 0.6),
+        lastModified: new Date(a.date),
       })
     ),
 
@@ -70,6 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entry((l) => `/${l}/${page}`, {
         priority: 0.3,
         changeFrequency: "yearly",
+        // Matches the "last updated" date shown on the pages themselves.
+        lastModified: new Date(2026, 1, 1),
       })
     ),
   ];

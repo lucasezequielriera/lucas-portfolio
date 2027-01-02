@@ -11,7 +11,26 @@ export async function generateMetadata({
   const t = getDictionary(locale as Locale);
   return {
     title: `${t.legal.legalTitle} — Lucas Riera`,
+    description:
+      locale === "es"
+        ? "Datos identificativos, condiciones de uso y términos legales del sitio web de Lucas Riera."
+        : locale === "fr"
+          ? "Informations d'identification, conditions d'utilisation et mentions légales du site de Lucas Riera."
+          : "Identification details, terms of use and legal terms for Lucas Riera's website.",
     robots: { index: true, follow: true },
+    openGraph: {
+      title: `${t.legal.legalTitle} — Lucas Riera`,
+      url: `https://www.lucasriera.com/${locale}/aviso-legal`,
+    },
+    alternates: {
+      canonical: `/${locale}/aviso-legal`,
+      languages: {
+        es: "/es/aviso-legal",
+        en: "/en/aviso-legal",
+        fr: "/fr/aviso-legal",
+        "x-default": "/es/aviso-legal",
+      },
+    },
   };
 }
 

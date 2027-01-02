@@ -11,7 +11,26 @@ export async function generateMetadata({
   const t = getDictionary(locale as Locale);
   return {
     title: `${t.legal.cookieTitle} — Lucas Riera`,
+    description:
+      locale === "es"
+        ? "Qué cookies usa lucasriera.com, para qué sirven y cómo aceptarlas o rechazarlas."
+        : locale === "fr"
+          ? "Quels cookies utilise lucasriera.com, à quoi ils servent et comment les accepter ou les refuser."
+          : "What cookies lucasriera.com uses, what they're for, and how to accept or decline them.",
     robots: { index: true, follow: true },
+    openGraph: {
+      title: `${t.legal.cookieTitle} — Lucas Riera`,
+      url: `https://www.lucasriera.com/${locale}/cookies`,
+    },
+    alternates: {
+      canonical: `/${locale}/cookies`,
+      languages: {
+        es: "/es/cookies",
+        en: "/en/cookies",
+        fr: "/fr/cookies",
+        "x-default": "/es/cookies",
+      },
+    },
   };
 }
 

@@ -1038,7 +1038,7 @@ const fr: Dictionary = {
     ...en.meta,
     title: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
     description: () =>
-      "Je crée des sites web, des systèmes sur mesure et j'implémente l'IA pour automatiser des processus. Depuis 2020, je construis une réputation professionnelle nationale et internationale.",
+      "Je crée des sites, des systèmes et j'implémente l'IA pour automatiser des processus, depuis 2020, avec une réputation professionnelle internationale.",
     ogTitle: "Lucas Riera — Sites web, systèmes et IA pour entreprises",
     ogDescription: () =>
       "Depuis 2020, je construis une réputation professionnelle nationale et internationale. Sites web, systèmes pour entreprises et IA qui automatise des processus.",

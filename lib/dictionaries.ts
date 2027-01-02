@@ -110,7 +110,6 @@ export interface Dictionary {
     maryRole: string;
     maryRelation: string;
     nicolasRole: string;
-    starsLabel: string;
   };
   contact: {
     title: string;
@@ -349,7 +348,6 @@ const es: Dictionary = {
     maryRole: "Senior Analyst / Developer · United Airlines",
     maryRelation: "Supervisora directa de Lucas",
     nicolasRole: "Frontend Engineer · Compañero de equipo",
-    starsLabel: "5 de 5 estrellas",
   },
   contact: {
     title: "¿Tienes algo en mente?",
@@ -655,7 +653,6 @@ const en: Dictionary = {
     maryRole: "Senior Analyst / Developer · United Airlines",
     maryRelation: "Lucas's direct supervisor",
     nicolasRole: "Frontend Engineer · Teammate",
-    starsLabel: "5 out of 5 stars",
   },
   contact: {
     title: "Got something in mind?",

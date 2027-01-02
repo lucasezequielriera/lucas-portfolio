@@ -48,11 +48,11 @@ export function ServicesPanel({ locale }: { locale: Locale }) {
           {locale === "es"
             ? "También puedes contratarme como programador freelance remoto para proyectos internacionales."
             : locale === "fr"
-              ? "Vous pouvez aussi me contacter comme developpeur freelance remote pour des projets internationaux."
+              ? "Vous pouvez aussi me contacter comme développeur freelance remote pour des projets internationaux."
               : "You can also hire me as a remote freelance developer for international projects."}
         </p>
         <Link href={`/${locale}/services/${remoteSlug}`} className="mt-2 inline-flex text-cyan-300 transition hover:text-cyan-200">
-          {locale === "es" ? "Ver landing de programador remoto →" : locale === "fr" ? "Voir la landing →" : "View remote developer landing →"}
+          {locale === "es" ? "Ver landing de programador remoto →" : locale === "fr" ? "Voir la page développeur remote →" : "View remote developer landing →"}
         </Link>
       </div>
     </div>

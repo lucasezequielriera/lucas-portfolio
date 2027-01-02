@@ -89,7 +89,7 @@ function ProjectDetail({
               href={`/${locale}/proyectos/${project.slug}`}
               className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition ${colors.ctaBg}`}
             >
-              {textLocale === "es" ? "Caso completo" : "Full case"}
+              {locale === "es" ? "Caso completo" : locale === "fr" ? "Étude complète" : "View case study"}
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
           </div>

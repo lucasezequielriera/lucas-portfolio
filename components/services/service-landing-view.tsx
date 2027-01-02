@@ -74,7 +74,7 @@ export function ServiceLandingView({
                   : "Tell me what you're trying to get done and I'll tell you how I'd approach it, what it costs and how long it takes."}
             </p>
             <OpenContactButton className="mt-4 inline-flex rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-white/90">
-              {loc === "es" ? "Contactar" : loc === "fr" ? "Contact" : "Contact me"}
+              {loc === "es" ? "Escríbeme" : loc === "fr" ? "Écrivez-moi" : "Write to me"}
             </OpenContactButton>
           </section>
 

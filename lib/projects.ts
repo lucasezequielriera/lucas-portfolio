@@ -111,8 +111,8 @@ export const projects: Project[] = [
       en: "Portfolio and personal site for an artist. Its own design, instant loading and animations only where they belong.",
     },
     problem: {
-      es: "Los profesionales creativos necesitan una presencia web que refleje su identidad y nivel de calidad, pero la mayoría termina con templates genéricos que no transmiten quiénes son. Sandra necesitaba un sitio que representara su marca personal con un diseño único, rápido y profesional.",
-      en: "Creative professionals need a web presence that reflects their identity and quality standards, but most end up with generic templates that don't convey who they are. Sandra needed a site that represented her personal brand with a unique, fast and professional design.",
+      es: "Los profesionales creativos necesitan una presencia web que refleje su identidad y nivel de calidad, pero la mayoría termina con templates genéricos que no transmiten quiénes son. Sandra necesitaba un sitio construido a partir de su propio trabajo, no de una plantilla, que cargara rápido y se sintiera como ella.",
+      en: "Creative professionals need a web presence that reflects their identity and quality standards, but most end up with generic templates that don't convey who they are. Sandra needed a site built around her own work, not a template, that loaded fast and felt like her.",
     },
     solution: {
       es: "Diseño hecho a partir de su trabajo, no de una plantilla. Animaciones con Framer Motion donde suman y en ningún lado más, Next.js para que cargue al instante y el SEO configurado desde el primer día.",
@@ -203,8 +203,8 @@ export const projects: Project[] = [
       en: "Team collaboration and management platform. Project organization, centralized communication and optimized workflows.",
     },
     problem: {
-      es: "Los equipos de desarrollo distribuidos usan múltiples herramientas desconectadas para gestionar proyectos, comunicarse y hacer seguimiento del trabajo. Esto genera fricción, información perdida y procesos lentos que afectan directamente la productividad.",
-      en: "Distributed development teams use multiple disconnected tools to manage projects, communicate and track work. This creates friction, lost information and slow processes that directly impact productivity.",
+      es: "Los equipos de desarrollo distribuidos usan múltiples herramientas desconectadas para gestionar proyectos, comunicarse y hacer seguimiento del trabajo. La información se pierde entre herramientas y el equipo termina perdiendo tiempo en buscar en vez de trabajar.",
+      en: "Distributed development teams use multiple disconnected tools to manage projects, communicate and track work. Information gets lost between tools, and the team ends up spending time searching instead of working.",
     },
     solution: {
       es: "Gestión de proyectos, comunicación y automatizaciones en el mismo lugar, para que el equipo deje de saltar entre cinco herramientas. Tareas en tablero, canales integrados y dashboards de productividad.",
@@ -234,8 +234,8 @@ export const projects: Project[] = [
       en: "Complete personal finance platform. Income and expense tracking, financial habit analysis, real-time charts and data export. Designed for those who want total clarity over their money.",
     },
     problem: {
-      es: "La mayoría de las apps de finanzas personales son genéricas, limitadas o llenas de funciones innecesarias. Las personas necesitan una herramienta clara, rápida y visual para entender exactamente en qué gastan su dinero y cómo mejorar sus hábitos financieros sin tener que ser expertos en contabilidad.",
-      en: "Most personal finance apps are generic, limited or bloated with unnecessary features. People need a clear, fast and visual tool to understand exactly where their money goes and how to improve their financial habits without needing to be accounting experts.",
+      es: "La mayoría de las apps de finanzas personales son genéricas, limitadas o llenas de funciones innecesarias. Las personas necesitan ver de un vistazo en qué se les va la plata y cómo mejorar sus hábitos financieros, sin tener que interpretar un dashboard de contador.",
+      en: "Most personal finance apps are generic, limited or bloated with unnecessary features. People need to see at a glance where their money goes and how to improve their financial habits, without having to read an accountant's dashboard.",
     },
     solution: {
       es: "Registro de ingresos y gastos que categoriza solo, un dashboard con gráficos que se actualizan en vivo, tendencias mes a mes y exportación de datos. Preferí que hiciera pocas cosas y que se entendieran a la primera.",

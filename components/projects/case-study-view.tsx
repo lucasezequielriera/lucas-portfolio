@@ -95,7 +95,7 @@ export function CaseStudyView({ locale, project }: { locale: Locale; project: Pr
           <div className="shrink-0">
             <Segmented
               items={[
-                { key: "resumen", label: textLocale === "es" ? "Resumen" : "Overview" },
+                { key: "resumen", label: locale === "es" ? "Resumen" : locale === "fr" ? "Aperçu" : "Overview" },
                 { key: "capturas", label: t.caseStudy.screenshots },
               ]}
               value={tab}

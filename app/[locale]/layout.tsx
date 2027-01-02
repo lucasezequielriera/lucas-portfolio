@@ -241,39 +241,6 @@ export default async function LocaleLayout({
                 name: isEs ? "Francia" : "France",
               },
             ],
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "5",
-              bestRating: "5",
-              ratingCount: "2",
-              reviewCount: "2",
-            },
-            review: [
-              {
-                "@type": "Review",
-                author: { "@type": "Person", name: "Mary Sanchez" },
-                reviewBody:
-                  "Lucas is a highly capable developer and analyst who consistently demonstrated strong leadership and deep technical insight regarding best practices. He excels at troubleshooting complex issues and effectively conveying clear timelines to business partners.",
-                reviewRating: {
-                  "@type": "Rating",
-                  ratingValue: "5",
-                  bestRating: "5",
-                },
-                datePublished: "2025-09-29",
-              },
-              {
-                "@type": "Review",
-                author: { "@type": "Person", name: "Nicolas Soroka" },
-                reviewBody:
-                  "I strongly recommend Lucas based on our collaboration across multiple projects. His excellent communication skills, collaborative mindset, and meticulous attention to detail consistently lead to positive and successful outcomes.",
-                reviewRating: {
-                  "@type": "Rating",
-                  ratingValue: "5",
-                  bestRating: "5",
-                },
-                datePublished: "2025-08-02",
-              },
-            ],
           }),
         }}
       />

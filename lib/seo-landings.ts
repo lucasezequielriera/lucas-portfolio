@@ -32,12 +32,12 @@ export const landingEntries: LandingEntry[] = [
     title: {
       es: "Desarrollo de aplicaciones web a medida | Lucas Riera",
       en: "Custom web application development | Lucas Riera",
-      fr: "Developpement d'applications web sur mesure | Lucas Riera",
+      fr: "Développement d'applications web sur mesure | Lucas Riera",
     },
     description: {
-      es: "Programador full-stack para crear aplicaciones web escalables con enfoque en negocio, rendimiento y conversion.",
+      es: "Programador full-stack para crear aplicaciones web escalables con enfoque en negocio, rendimiento y conversión.",
       en: "Full-stack developer building scalable web applications focused on business impact, performance and conversion.",
-      fr: "Developpeur full-stack pour creer des applications web evolutives orientees business, performance et conversion.",
+      fr: "Développeur full-stack pour créer des applications web évolutives orientées business, performance et conversion.",
     },
     intro: {
       es: "Construyo aplicaciones web a medida. Suelen contratarme cuando ya probaron con una plantilla y se quedaron cortos.",
@@ -45,7 +45,7 @@ export const landingEntries: LandingEntry[] = [
       fr: "Je crée des applications web sur mesure. On me contacte en général après qu'un template ait montré ses limites.",
     },
     h2: {
-      es: "Que incluye el servicio",
+      es: "Qué incluye el servicio",
       en: "What this service includes",
       fr: "Ce que ce service inclut",
     },
@@ -162,7 +162,7 @@ export const landingEntries: LandingEntry[] = [
     description: {
       es: "Integraciones y soluciones con IA para automatizar procesos, mejorar productividad y escalar operaciones.",
       en: "AI integrations and solutions to automate workflows, increase productivity and scale operations.",
-      fr: "Integrations et solutions IA pour automatiser les processus, augmenter la productivite et scaler les operations.",
+      fr: "Intégrations et solutions IA pour automatiser les processus, augmenter la productivité et faire grandir les opérations.",
     },
     intro: {
       es: "Meto IA donde ahorra horas de verdad, no donde queda bien en una demo.",
@@ -170,7 +170,7 @@ export const landingEntries: LandingEntry[] = [
       fr: "Je mets l'IA là où elle fait vraiment gagner des heures, pas là où elle fait joli en démo.",
     },
     h2: {
-      es: "En que puedo ayudarte con IA",
+      es: "En qué puedo ayudarte con IA",
       en: "How I help with AI",
       fr: "Comment je peux aider avec l'IA",
     },
@@ -192,7 +192,7 @@ export const landingEntries: LandingEntry[] = [
       ],
     },
     keywords: {
-      es: ["soluciones IA", "automatizacion con IA", "consultor IA"],
+      es: ["soluciones IA", "automatización con IA", "consultor IA"],
       en: ["AI consultant", "AI solutions developer", "AI automation"],
       fr: ["consultant IA", "solutions IA entreprise", "automatisation IA"],
     },
@@ -280,14 +280,14 @@ export const landingEntries: LandingEntry[] = [
       fr: "conseil-technique-logiciel",
     },
     title: {
-      es: "Consultoria tecnica de software | Lucas Riera",
+      es: "Consultoría técnica de software | Lucas Riera",
       en: "Technical software consulting | Lucas Riera",
       fr: "Conseil technique logiciel | Lucas Riera",
     },
     description: {
-      es: "Consultoria tecnica para decisiones de arquitectura, rendimiento, calidad de codigo y escalabilidad.",
+      es: "Consultoría técnica para decisiones de arquitectura, rendimiento, calidad de código y escalabilidad.",
       en: "Technical consulting for architecture decisions, performance, code quality and scalability.",
-      fr: "Conseil technique pour architecture, performance, qualite du code et scalabilite.",
+      fr: "Conseil technique pour architecture, performance, qualité du code et scalabilité.",
     },
     intro: {
       es: "Te digo qué parte de tu sistema te va a doler en seis meses, y qué conviene hacer ahora.",
@@ -295,9 +295,9 @@ export const landingEntries: LandingEntry[] = [
       fr: "Je vous dis quelle partie de votre système va poser problème dans six mois, et ce qu'il vaut mieux faire maintenant.",
     },
     h2: {
-      es: "Consultoria para equipos y founders",
+      es: "Consultoría para equipos y fundadores",
       en: "Consulting for teams and founders",
-      fr: "Conseil pour equipes et fondateurs",
+      fr: "Conseil pour équipes et fondateurs",
     },
     bulletPoints: {
       es: [
@@ -317,7 +317,7 @@ export const landingEntries: LandingEntry[] = [
       ],
     },
     keywords: {
-      es: ["consultoria software", "consultor tecnico", "arquitectura de software"],
+      es: ["consultoría software", "consultor técnico", "arquitectura de software"],
       en: ["technical consultant", "software architecture consulting", "code audit"],
       fr: ["conseil logiciel", "consultant technique", "architecture logicielle"],
     },
@@ -336,7 +336,7 @@ export const landingEntries: LandingEntry[] = [
           a: "Reviso el código y la arquitectura, te muestro qué parte va a doler en seis meses y qué conviene hacer ahora, con un plan concreto y, cuando aplica, números de rendimiento antes y después.",
         },
         {
-          q: "¿Hacés auditorías puntuales o solo consultoría continua?",
+          q: "¿Haces auditorías puntuales o solo consultoría continua?",
           a: "Las dos. Una revisión puntual antes de una decisión importante, o acompañamiento más seguido si tu equipo está creciendo.",
         },
         {
@@ -372,8 +372,8 @@ export const landingEntries: LandingEntry[] = [
           a: "À partir de 30 €. Une revue ponctuelle d'architecture ou de performance est facturée à partir de ce tarif ; un accompagnement plus régulier se discute séparément.",
         },
         {
-          q: "A quoi sert le conseil technique si j'ai déjà une équipe de développement ?",
-          a: "A avoir un deuxième avis sans le biais de la personne qui a écrit le code. C'est surtout utile avant une décision coûteuse à annuler : changer d'architecture, migrer de base de données, passer à beaucoup plus de trafic.",
+          q: "À quoi sert le conseil technique si j'ai déjà une équipe de développement ?",
+          a: "À avoir un deuxième avis sans le biais de la personne qui a écrit le code. C'est surtout utile avant une décision coûteuse à annuler : changer d'architecture, migrer de base de données, passer à beaucoup plus de trafic.",
         },
         {
           q: "Comment se déroule le processus ?",
@@ -407,12 +407,12 @@ export const landingEntries: LandingEntry[] = [
     title: {
       es: "Programador freelance remoto | Lucas Riera",
       en: "Remote freelance software developer | Lucas Riera",
-      fr: "Developpeur freelance remote | Lucas Riera",
+      fr: "Développeur freelance remote | Lucas Riera",
     },
     description: {
-      es: "Servicios de programacion freelance remota para startups y empresas que buscan ejecucion rapida y calidad premium.",
+      es: "Servicios de programación freelance remota para startups y empresas que buscan ejecución rápida y calidad premium.",
       en: "Remote freelance software development services for startups and companies seeking fast execution and premium quality.",
-      fr: "Services de developpement logiciel freelance remote pour startups et entreprises recherchant execution rapide et qualite premium.",
+      fr: "Services de développement logiciel freelance remote pour startups et entreprises recherchant exécution rapide et qualité premium.",
     },
     intro: {
       es: "Trabajo en remoto desde hace años con equipos en varios husos horarios. Viví en 16 países, así que la parte de coordinarse la tengo resuelta.",
@@ -420,7 +420,7 @@ export const landingEntries: LandingEntry[] = [
       fr: "Je travaille en remote depuis des années avec des équipes sur plusieurs fuseaux horaires. J'ai vécu dans 16 pays, donc la coordination est déjà réglée.",
     },
     h2: {
-      es: "Por que contratarme como freelance",
+      es: "Por qué contratarme como freelance",
       en: "Why work with me as a freelancer",
       fr: "Pourquoi travailler avec moi en freelance",
     },

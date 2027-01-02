@@ -26,7 +26,8 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const h = await headers();
-  const lang = h.get("x-locale") || "es";
+  const headerLocale = h.get("x-locale");
+  const lang = headerLocale === "en" || headerLocale === "fr" ? headerLocale : "es";
 
   return (
     <html lang={lang} suppressHydrationWarning>

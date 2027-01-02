@@ -66,7 +66,7 @@ export async function POST(request: NextRequest) {
       from: "Portfolio <hola@lucasriera.com>",
       to: "lucasezequielriera@gmail.com",
       replyTo: email,
-      subject: `Nuevo mensaje de ${name} — lucasriera.com`,
+      subject: `Nuevo mensaje de ${safeName} — lucasriera.com`,
       html: `
         <div style="font-family:sans-serif;max-width:600px;margin:0 auto">
           <h2 style="color:#67e8f9">Nuevo mensaje desde tu portfolio</h2>
@@ -81,7 +81,7 @@ export async function POST(request: NextRequest) {
     if (resendError) {
       log("error", "Resend error", { error: resendError.message, ip });
       return NextResponse.json(
-        { error: resendError.message, code: "SEND_FAILED" },
+        { error: "No pudimos enviar tu mensaje, intenta más tarde.", code: "SEND_FAILED" },
         { status: 422 }
       );
     }

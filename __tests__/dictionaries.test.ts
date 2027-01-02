@@ -69,12 +69,12 @@ describe("getDictionary", () => {
   });
 });
 
-function getLeafKeys(obj: Record<string, unknown>, prefix = ""): string[] {
+function getLeafKeys(obj: object, prefix = ""): string[] {
   const keys: string[] = [];
-  for (const [k, v] of Object.entries(obj)) {
+  for (const [k, v] of Object.entries(obj as Record<string, unknown>)) {
     const path = prefix ? `${prefix}.${k}` : k;
     if (v !== null && typeof v === "object" && !Array.isArray(v)) {
-      keys.push(...getLeafKeys(v as Record<string, unknown>, path));
+      keys.push(...getLeafKeys(v, path));
     } else {
       keys.push(path);
     }
